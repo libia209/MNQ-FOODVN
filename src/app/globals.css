@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FDFBF7;
+    color: #231F20;
+  }
+
+  body {
+    background-color: #FDFBF7;
+    color: #231F20;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background-color: #A8442A;
+    color: #FDFBF7;
+  }
+}
+
+.editorial-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(168, 68, 42, 0.35) 20%,
+    rgba(168, 68, 42, 0.35) 80%,
+    transparent 100%
+  );
+}
+
+.editorial-dropcap::first-letter {
+  float: left;
+  font-family: var(--font-playfair), Georgia, serif;
+  font-size: 3.75rem;
+  line-height: 0.85;
+  padding-right: 0.65rem;
+  padding-top: 0.25rem;
+  color: #A8442A;
+  font-weight: 700;
+}

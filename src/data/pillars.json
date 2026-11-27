@@ -1,0 +1,432 @@
+{
+  "section": {
+    "vi": {
+      "eyebrow": "Phần II · Các trụ cột văn hóa",
+      "heading": "Bốn mạch nguồn kiến tạo hồn cốt Việt",
+      "description": "Khám phá bốn trụ cột văn hóa nâng đỡ bản sắc dân tộc, với trọng tâm là di sản ẩm thực ba miền và tinh hoa xứ Quảng."
+    },
+    "en": {
+      "eyebrow": "Part II · Cultural Pillars",
+      "heading": "Four Streams Shaping Vietnamese Soul",
+      "description": "Explore the four cultural pillars sustaining national identity, centered on three-region gastronomy and the essence of Quang Nam – Da Nang."
+    }
+  },
+  "pillars": [
+    {
+      "id": "cuisine",
+      "vi": {
+        "tab": "Ẩm thực",
+        "badge": "Trọng tâm di sản",
+        "title": "Ẩm thực Ba Miền & Tâm điểm Quảng Nam – Đà Nẵng",
+        "intro": "Nếu Phở Bắc thanh tao trong từng muỗng nước dùng ninh xương, Bún bò Huế nồng nàn sả ruốc, và Cơm tấm Nam Bộ hào sảng vị sườn bì chả, thì ẩm thực xứ Quảng lại chinh phục thực khách bằng sự mặn mòi, chân chất và kết hợp đa giác quan.",
+        "groups": [
+          {
+            "heading": "Đặc sản biểu tượng Xứ Quảng",
+            "items": [
+              {
+                "name": "Mì Quảng (Tôm thịt · Cá lóc · Gà ta)",
+                "tag": "Linh hồn xứ Quảng",
+                "desc": "Sợi mì tráng tay dẻo mềm nhuộm nghệ vàng, chan nước nhưn sâm sấp đậm đà từ tôm đất, thịt ba chỉ, cá lóc đồng hay gà ta thả vườn, ăn kèm đậu phộng rang và bánh tráng mè."
+              },
+              {
+                "name": "Cao Lầu Hội An",
+                "tag": "Di sản phố Hội",
+                "desc": "Sợi mì vàng ươm ngâm nước tro Cù Lao Chàm và nước giếng Bá Lễ, phối cùng thịt xá xíu, da heo chiên giòn và rau sống Trà Quế."
+              },
+              {
+                "name": "Bánh tráng cuốn thịt heo hai đầu da",
+                "tag": "Đặc sản Đà Nẵng",
+                "desc": "Thịt heo luộc cắt lát mỏng giữ nguyên hai đầu da dẻo béo, cuốn cùng bánh tráng Đại Lộc, mì ướt, rau rừng và chấm mắm nêm dậy mùi thơm."
+              },
+              {
+                "name": "Cơm gà Hội An",
+                "tag": "Mỹ vị phố cổ",
+                "desc": "Hạt cơm dẻo thơm nấu bằng nước luộc gà và nghệ tươi, ăn cùng gà xé phay bóp hành tây, rau răm và chén nước mắm ớt tỏi."
+              },
+              {
+                "name": "Bún chả cá Đà Nẵng",
+                "tag": "Hương vị biển Đông",
+                "desc": "Nước dùng ngọt thanh từ xương cá, bí đỏ, su hào, thơm và măng tươi, hòa quyện chả cá thu – cá mối quết tay dai ngọt."
+              },
+              {
+                "name": "Bánh đập – Hến xào",
+                "tag": "Món quê Cẩm Nam",
+                "desc": "Lớp bánh tráng nướng giòn kẹp bánh ướt mềm ở giữa, đập nhẹ trước khi chấm mắm cái và xúc hến sông Thu Bồn xào sả ớt."
+              }
+            ]
+          },
+          {
+            "heading": "Nguyên liệu bản địa & Nghệ thuật thưởng thức",
+            "items": [
+              {
+                "name": "Rau sống Trà Quế",
+                "tag": "Thổ nhưỡng Cẩm Hà",
+                "desc": "Trồng trên đất pha cát và bón bằng rong sông Cổ Cò, tạo nên vị húng lủi, diếp cá, tía tô thơm nồng khó nơi nào sánh kịp."
+              },
+              {
+                "name": "Nước mắm Nam Ô",
+                "tag": "Di sản 400 năm",
+                "desc": "Ủ chượp từ cá cơm than đánh bắt tháng Ba âm lịch trong thùng gỗ mít, cho giọt mắm nâu cánh gián mặn mà hậu ngọt."
+              },
+              {
+                "name": "Ớt xiêm rừng & Ớt rim xứ Quảng",
+                "tag": "Gia vị đánh thức vị giác",
+                "desc": "Ớt xiêm xanh cay gắt hương núi rừng Trà My và hũ ớt rim tỏi đường sền sệt đỏ au trên mọi bàn ăn Quảng Nam."
+              },
+              {
+                "name": "Thưởng thức đa giác quan",
+                "tag": "Triết lý ăn uống",
+                "desc": "Người Quảng ăn bằng mắt qua sắc vàng nghệ – xanh rau, bằng mũi qua mùi mắm nêm – nén phi, và bằng tai qua tiếng bẻ bánh tráng giòn rụm."
+              }
+            ]
+          },
+          {
+            "heading": "Bản hòa tấu Ba Miền",
+            "items": [
+              {
+                "name": "Phở Bắc · Bún thang Hà Nội",
+                "tag": "Miền Bắc",
+                "desc": "Đề cao sự tinh tế, nước dùng trong vắt, gia vị thảo quả – hoa hồi chừng mực, tôn vinh vị ngọt tự nhiên."
+              },
+              {
+                "name": "Bún bò Huế · Mì Quảng",
+                "tag": "Miền Trung",
+                "desc": "Đậm đà, cay nồng và sâu sắc, kết tinh từ nắng gió duyên hải và ký ức giao thoa văn hóa."
+              },
+              {
+                "name": "Cơm tấm · Hủ tiếu Nam Bộ",
+                "tag": "Miền Nam",
+                "desc": "Phóng khoáng, ngọt hậu nước dừa và giàu sản vật sông nước phù sa Cửu Long."
+              }
+            ]
+          }
+        ]
+      },
+      "en": {
+        "tab": "Cuisine",
+        "badge": "Core Focus",
+        "title": "Three-Region Gastronomy & Quang Nam – Da Nang Spotlight",
+        "intro": "While Northern Pho prizes clarity, Hue Bun Bo radiates lemongrass warmth, and Southern Com Tam celebrates abundance, Quang cuisine captivates through its honest, savory depth and multisensory dining ritual.",
+        "groups": [
+          {
+            "heading": "Signature Quang Specialties",
+            "items": [
+              {
+                "name": "Mi Quang (Shrimp & Pork · Snakehead Fish · Free-range Chicken)",
+                "tag": "Soul of Quang Land",
+                "desc": "Hand-steamed turmeric rice noodles bathed in a concentrated, shallow broth, topped with roasted peanuts, sesame rice cracker, and fresh Tra Que greens."
+              },
+              {
+                "name": "Cao Lau Hoi An",
+                "tag": "Ancient Port Heritage",
+                "desc": "Chewy amber noodles crafted with Cu Lao Cham wood ash and Ba Le well water, layered with char siu pork, crispy pork crackling, and local herbs."
+              },
+              {
+                "name": "Sliced Pork Rolled in Rice Paper (Banh Trang Cuon Thit Heo)",
+                "tag": "Da Nang Classic",
+                "desc": "Tender boiled pork with skin on both ends, wrapped in Dai Loc rice paper with wet noodles, wild herbs, and pungent fermented anchovy sauce."
+              },
+              {
+                "name": "Hoi An Chicken Rice (Com Ga)",
+                "tag": "Old Town Delicacy",
+                "desc": "Fragrant turmeric-infused rice cooked in chicken broth, served with shredded free-range chicken, pickled papaya, and Vietnamese coriander."
+              },
+              {
+                "name": "Da Nang Fishcake Noodle Soup (Bun Cha Ca)",
+                "tag": "Coastal Flavor",
+                "desc": "Sweet-savory broth simmered from fish bones, pumpkin, cabbage, and pineapple, paired with hand-pounded mackerel fishcakes."
+              },
+              {
+                "name": "Smashed Rice Cracker & Stir-fried River Clams (Banh Dap – Hen Xao)",
+                "tag": "Cam Nam Countryside",
+                "desc": "Crispy grilled rice paper sandwiching soft steamed rice sheets, cracked by hand and dipped in fermented fish paste alongside spiced Thu Bon clams."
+              }
+            ]
+          },
+          {
+            "heading": "Indigenous Ingredients & Multisensory Ritual",
+            "items": [
+              {
+                "name": "Tra Que Herb Village",
+                "tag": "Cam Ha Terroir",
+                "desc": "Nurtured in sandy loam fertilized with Co Co river seaweed, yielding intensely aromatic mint, perilla, and fish-mint."
+              },
+              {
+                "name": "Nam O Fish Sauce",
+                "tag": "400-Year Craft",
+                "desc": "Black anchovies caught in the third lunar month and aged in jackfruit-wood vats for amber clarity and lingering umami."
+              },
+              {
+                "name": "Wild Forest Chili & Braised Quang Chili Jam",
+                "tag": "Awakening the Palate",
+                "desc": "Fiery green bird's-eye chilies from Tra My mountains and glossy garlic-caramelized chili paste on every Quang table."
+              },
+              {
+                "name": "Multisensory Dining",
+                "tag": "Living Philosophy",
+                "desc": "Quang dining engages sight (turmeric gold and herb green), smell (fermented anchovy and shallots), and sound (the crisp snap of rice paper)."
+              }
+            ]
+          },
+          {
+            "heading": "Three-Region Harmony",
+            "items": [
+              {
+                "name": "Northern Pho · Bun Thang",
+                "tag": "North",
+                "desc": "Refined restraint, crystal-clear broths, and delicate aromatics honoring natural sweetness."
+              },
+              {
+                "name": "Central Bun Bo Hue · Mi Quang",
+                "tag": "Central",
+                "desc": "Bold, spiced, and deeply savory—forged by coastal winds and historic cultural crossroads."
+              },
+              {
+                "name": "Southern Com Tam · Hu Tieu",
+                "tag": "South",
+                "desc": "Generous, coconut-kissed, and brimming with Mekong Delta harvests."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "architecture",
+      "vi": {
+        "tab": "Trang phục & Kiến trúc",
+        "badge": "Hình hài di sản",
+        "title": "Nếp nhà rường, phố cổ & sắc thổ cẩm đại ngàn",
+        "intro": "Từ tà áo dài thướt tha, áo bà ba mộc mạc đến thổ cẩm dệt tay của đồng bào Cơ Tu trên dãy Trường Sơn, trang phục và kiến trúc kể câu chuyện thích ứng hài hòa với thiên nhiên.",
+        "groups": [
+          {
+            "heading": "Trang phục truyền thống",
+            "items": [
+              {
+                "name": "Áo dài Việt Nam & Áo ngũ thân",
+                "tag": "Quốc phục",
+                "desc": "Đường cắt mềm mại tôn vinh dáng vóc, mang tinh thần kín đáo, thanh lịch của người Việt qua bao thế hệ."
+              },
+              {
+                "name": "Áo bà ba",
+                "tag": "Nét mộc mạc Nam Bộ",
+                "desc": "Gắn liền với đời sống lao động sông nước, giản dị, thoáng mát và thấm đẫm nghĩa tình quê hương."
+              },
+              {
+                "name": "Thổ cẩm Cơ Tu",
+                "tag": "Tây Giang – Nam Giang",
+                "desc": "Dệt bằng khung cửi truyền thống với hạt cườm trắng đính trực tiếp lên sợi vải đen, đỏ, chàm kể chuyện núi rừng."
+              }
+            ]
+          },
+          {
+            "heading": "Kiến trúc bản địa",
+            "items": [
+              {
+                "name": "Nhà rường xứ Quảng",
+                "tag": "Mộc bản truyền thống",
+                "desc": "Kết cấu cột kèo gỗ mít, gỗ kiền kiền chạm khắc tinh xảo với mộng gỗ không đinh sắt, chống chọi bão gió miền Trung."
+              },
+              {
+                "name": "Phố cổ Hội An & Mái ngói âm dương",
+                "tag": "Di sản Thế giới",
+                "desc": "Những dãy nhà ống tường vàng rêu phong, mái ngói âm dương điều hòa khí hậu và hiên nhà đón gió sông Hoài."
+              }
+            ]
+          }
+        ]
+      },
+      "en": {
+        "tab": "Attire & Architecture",
+        "badge": "Living Forms",
+        "title": "Timber Beam Houses, Ancient Streets & Co Tu Brocade",
+        "intro": "From the flowing Ao Dai and humble Ao Ba Ba to handwoven Co Tu brocade in the Truong Son mountains, Vietnamese attire and architecture express harmony with climate and community.",
+        "groups": [
+          {
+            "heading": "Traditional Attire",
+            "items": [
+              {
+                "name": "Ao Dai & Five-Panel Tunic",
+                "tag": "National Heritage",
+                "desc": "Graceful tailoring that embodies poise, modesty, and centuries of Vietnamese aesthetic evolution."
+              },
+              {
+                "name": "Ao Ba Ba",
+                "tag": "Southern Simplicity",
+                "desc": "Buttoned cotton tunic born of riverine daily life—lightweight, practical, and warm-hearted."
+              },
+              {
+                "name": "Co Tu Handwoven Brocade",
+                "tag": "Tay Giang – Nam Giang",
+                "desc": "Woven on backstrap looms with white glass beads inlaid into indigo, crimson, and charcoal motifs."
+              }
+            ]
+          },
+          {
+            "heading": "Vernacular Architecture",
+            "items": [
+              {
+                "name": "Quang Timber Beam House (Nha Ruong)",
+                "tag": "Master Carpentry",
+                "desc": "Mortise-and-tenon jackfruit wood frames built without nails, engineered to endure Central typhoons."
+              },
+              {
+                "name": "Hoi An Ancient Town & Yin-Yang Tile Roofs",
+                "tag": "UNESCO World Heritage",
+                "desc": "Ochre-walled shophouses crowned with moss-kissed yin-yang clay tiles that naturally cool tropical interiors."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "festivals",
+      "vi": {
+        "tab": "Lễ hội & Tín ngưỡng",
+        "badge": "Tâm thức cộng đồng",
+        "title": "Nơi biển cả, sông Thu và ánh đèn rằm hòa nhịp",
+        "intro": "Tín ngưỡng dân gian miền Trung gắn chặt với biển Đông và dòng sông Thu Bồn, nơi người dân gửi gắm ước vọng mưa thuận gió hòa và lòng tri ân tiền nhân.",
+        "groups": [
+          {
+            "heading": "Lễ hội tiêu biểu Đà Nẵng – Quảng Nam",
+            "items": [
+              {
+                "name": "Lễ hội Cầu ngư Đà Nẵng",
+                "tag": "Di sản văn hóa phi vật thể",
+                "desc": "Tổ chức trang trọng tại các làng chài Thanh Khê, Mân Thái, Nam Ô để tri ân Cá Ông và cầu một mùa biển bình an, tôm cá đầy khoang."
+              },
+              {
+                "name": "Lễ hội Tết Nguyên Tiêu Hội An",
+                "tag": "Rằm tháng Giêng",
+                "desc": "Phố cổ bừng sáng hương trầm và đèn lồng tại các hội quán, đình làng, cầu phúc lộc đầu năm mới."
+              },
+              {
+                "name": "Lễ hội Đêm rằm Phố cổ",
+                "tag": "Ngày 14 Âm lịch hàng tháng",
+                "desc": "Tắt ánh đèn điện, thắp sáng ngàn chiếc đèn lồng lụa, thả hoa đăng trên sông Hoài và nghe hát Bài Chòi giữa phố."
+              }
+            ]
+          }
+        ]
+      },
+      "en": {
+        "tab": "Festivals & Beliefs",
+        "badge": "Sacred Rhythms",
+        "title": "Where Ocean Tides, Thu Bon River & Full-Moon Lanterns Meet",
+        "intro": "Central Vietnam's folk beliefs are deeply anchored in the sea and river, expressing gratitude to ancestors and prayers for calm voyages.",
+        "groups": [
+          {
+            "heading": "Signature Da Nang – Quang Nam Festivals",
+            "items": [
+              {
+                "name": "Cau Ngu Whale-Worship Festival (Da Nang)",
+                "tag": "National Intangible Heritage",
+                "desc": "Celebrated by coastal fishing villages like Thanh Khe, Man Thai, and Nam O to honor the Whale Spirit and pray for safe, abundant seas."
+              },
+              {
+                "name": "Lantern Festival of First Full Moon (Hoi An)",
+                "tag": "15th of First Lunar Month",
+                "desc": "Assembly halls and communal temples glow with incense and silk lanterns as families gather to pray for peace and prosperity."
+              },
+              {
+                "name": "Hoi An Full Moon Lantern Night",
+                "tag": "Every 14th Lunar Night",
+                "desc": "Electric lights dim across the Old Town, giving way to glowing lanterns, floating river candles, and live Bai Choi folk singing."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "arts",
+      "vi": {
+        "tab": "Nghệ thuật & Âm nhạc",
+        "badge": "Thanh âm & Bàn tay",
+        "title": "Bài Chòi di sản nhân loại & Làng nghề trăm năm",
+        "intro": "Tiếng phách tre, câu hò khoan đối đáp và đôi bàn tay tài hoa của nghệ nhân đất gốm, đất đồng đã giữ cho hồn cốt xứ Quảng bền bỉ qua nhiều thế kỷ.",
+        "groups": [
+          {
+            "heading": "Âm nhạc & Diễn xướng dân gian",
+            "items": [
+              {
+                "name": "Nghệ thuật Bài Chòi Trung Bộ",
+                "tag": "Di sản UNESCO",
+                "desc": "Sự kết hợp độc đáo giữa âm nhạc, thơ ca, diễn xuất và trò chơi dân gian trên chòi tre mỗi dịp xuân về."
+              },
+              {
+                "name": "Làn điệu dân ca Quảng Nam",
+                "tag": "Hò khoan · Lý · Vè",
+                "desc": "Mộc mạc, dí dỏm mà sâu lắng, phản ánh tâm tư người nông dân bên bờ sông Thu Bồn và vùng trung du."
+              }
+            ]
+          },
+          {
+            "heading": "Thủ công mỹ nghệ truyền thống",
+            "items": [
+              {
+                "name": "Làng gốm Thanh Hà",
+                "tag": "Hội An · Hơn 500 năm",
+                "desc": "Đất sét sông Thu Bồn được chuốt tay trên bàn xoay, nung củi cho sắc đỏ nâu mộc mạc không men."
+              },
+              {
+                "name": "Làng đúc đồng Phước Kiều",
+                "tag": "Điện Bàn · Hơn 400 năm",
+                "desc": "Nổi tiếng với nghệ thuật đúc chiêng, chuông, trống đồng và nhạc cụ truyền thống có âm sắc vang vọng."
+              },
+              {
+                "name": "Làng đá mỹ nghệ Non Nước",
+                "tag": "Ngũ Hành Sơn · Đà Nẵng",
+                "desc": "Tác phẩm điêu khắc tinh xảo từ đá cẩm thạch Ngũ Hành Sơn, kết nối kỹ nghệ Chăm Pa và Đại Việt."
+              }
+            ]
+          }
+        ]
+      },
+      "en": {
+        "tab": "Arts & Music",
+        "badge": "Sound & Craft",
+        "title": "UNESCO Bai Choi Folk Art & Centuries-Old Craft Villages",
+        "intro": "Bamboo clappers, improvised folk verses, and the steady hands of potters, bronze casters, and stone carvers keep Quang Nam's creative spirit alive.",
+        "groups": [
+          {
+            "heading": "Folk Music & Performing Arts",
+            "items": [
+              {
+                "name": "Bai Choi Art of Central Vietnam",
+                "tag": "UNESCO Intangible Heritage",
+                "desc": "A lively fusion of poetry, music, theatre, and bamboo-tower card games performed during spring festivals."
+              },
+              {
+                "name": "Quang Nam Folk Melodies",
+                "tag": "Ho Khoan · Ly · Ve",
+                "desc": "Witty, earthy work songs and river chants echoing life along the Thu Bon River."
+              }
+            ]
+          },
+          {
+            "heading": "Traditional Handicrafts",
+            "items": [
+              {
+                "name": "Thanh Ha Pottery Village",
+                "tag": "Hoi An · 500+ Years",
+                "desc": "Hand-thrown river clay fired in wood kilns to achieve warm, unglazed terracotta tones."
+              },
+              {
+                "name": "Phuoc Kieu Bronze Casting",
+                "tag": "Dien Ban · 400+ Years",
+                "desc": "Renowned for resonant gongs, temple bells, and ceremonial bronze vessels."
+              },
+              {
+                "name": "Non Nuoc Stone Carving",
+                "tag": "Marble Mountains · Da Nang",
+                "desc": "Intricate marble sculptures bridging Champa heritage and contemporary Vietnamese artistry."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

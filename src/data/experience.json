@@ -1,0 +1,194 @@
+{
+  "section": {
+    "vi": {
+      "eyebrow": "Phần V · Trải nghiệm thực tế & Kết nối",
+      "heading": "Mang di sản từ màn hình vào hành trình của bạn",
+      "description": "Gợi ý lịch trình 3 ngày 2 đêm khám phá vị xứ Quảng, danh bạ bảo tàng – làng nghề mở cửa đón khách và cổng đóng góp tư liệu cộng đồng."
+    },
+    "en": {
+      "eyebrow": "Part V · Real-World Experience & Connection",
+      "heading": "Carry Heritage from Screen to Journey",
+      "description": "A curated 3-day 2-night culinary itinerary, directory of museums and craft villages, and community archive submission."
+    }
+  },
+  "itinerary": {
+    "vi": {
+      "title": "Tour Ẩm thực 3 Ngày 2 Đêm: “Đà Nẵng – Hội An: Nhấp môi vị xứ Quảng”",
+      "days": [
+        {
+          "day": "Ngày 01",
+          "theme": "Đà Nẵng · Biển Đông & Vị mặn Nam Ô",
+          "stops": [
+            "Sáng: Thưởng thức Bún chả cá Đà Nẵng nóng hổi, ghé Bảo tàng Điêu khắc Chăm tìm hiểu cội nguồn Chăm Pa.",
+            "Chiều: Tham quan làng nước mắm Nam Ô, trải nghiệm quy trình ủ chượp truyền thống và thưởng thức gỏi cá.",
+            "Tối: Dạo cầu Rồng, thưởng thức Bánh tráng cuốn thịt heo hai đầu da và nghe sóng biển Mỹ Khê."
+          ]
+        },
+        {
+          "day": "Ngày 02",
+          "theme": "Điện Bàn – Trà Quế – Phố cổ Hội An",
+          "stops": [
+            "Sáng: Ghé Điện Bàn thưởng thức Mì Quảng Phú Chiêm chính gốc và thăm làng đúc đồng Phước Kiều.",
+            "Chiều: Tới làng rau Trà Quế học trồng rau bằng rong sông, sau đó dạo làng gốm Thanh Hà bên sông Thu Bồn.",
+            "Tối: Thưởng thức Cao Lầu, Cơm gà Hội An, thả hoa đăng sông Hoài và nghe hát Bài Chòi."
+          ]
+        },
+        {
+          "day": "Ngày 03",
+          "theme": "Cẩm Nam – Non Nước & Quà quê mang về",
+          "stops": [
+            "Sáng: Qua cầu Cẩm Nam ăn Bánh đập – Hến xào, nhâm nhi cà phê phố cổ dưới mái ngói âm dương.",
+            "Trưa: Ghé làng đá mỹ nghệ Non Nước (Ngũ Hành Sơn) và Bảo tàng Đà Nẵng.",
+            "Chiều: Chọn mua bánh tráng Túy Loan, ớt rim xứ Quảng và nước mắm Nam Ô làm quà."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "3-Day 2-Night Food Tour: “Da Nang – Hoi An: Sipping the Taste of Quang Land”",
+      "days": [
+        {
+          "day": "Day 01",
+          "theme": "Da Nang · East Sea & Nam O Craft",
+          "stops": [
+            "Morning: Start with steaming Da Nang Fishcake Noodle Soup, then explore Champa sculpture at the Cham Museum.",
+            "Afternoon: Visit Nam O fish sauce village to see jackfruit-wood fermentation vats and taste coastal herring salad.",
+            "Evening: Stroll by Dragon Bridge, savor Pork Rice Paper Rolls, and unwind to My Khe ocean waves."
+          ]
+        },
+        {
+          "day": "Day 02",
+          "theme": "Dien Ban – Tra Que – Hoi An Ancient Town",
+          "stops": [
+            "Morning: Taste authentic Phu Chiem Mi Quang in Dien Ban and visit Phuoc Kieu bronze casting village.",
+            "Afternoon: Tend aromatic herbs in Tra Que Village and try hand-throwing clay at Thanh Ha Pottery Village.",
+            "Evening: Dine on Cao Lau and Hoi An Chicken Rice, float river lanterns, and join Bai Choi folk singing."
+          ]
+        },
+        {
+          "day": "Day 03",
+          "theme": "Cam Nam – Non Nuoc & Culinary Keepsakes",
+          "stops": [
+            "Morning: Cross to Cam Nam islet for Smashed Rice Cracker & Stir-fried Clams beneath yin-yang tiled eaves.",
+            "Midday: Explore Non Nuoc Marble Carving Village and the Da Nang Museum.",
+            "Afternoon: Pick up Tuy Loan sesame rice paper, braised Quang chili jam, and Nam O fish sauce."
+          ]
+        }
+      ]
+    }
+  },
+  "directory": {
+    "vi": {
+      "title": "Danh bạ Di sản & Làng nghề mở cửa",
+      "items": [
+        {
+          "type": "Bảo tàng",
+          "name": "Bảo tàng Điêu khắc Chăm",
+          "location": "Số 02 đường 2/9, Hải Châu, Đà Nẵng",
+          "hours": "07:00 – 17:00 hàng ngày"
+        },
+        {
+          "type": "Bảo tàng",
+          "name": "Bảo tàng Đà Nẵng",
+          "location": "Số 42 Bạch Đằng, Hải Châu, Đà Nẵng",
+          "hours": "08:00 – 17:00 (Thứ 2 – Chủ nhật)"
+        },
+        {
+          "type": "Làng nghề",
+          "name": "Làng rau Trà Quế",
+          "location": "Cẩm Hà, Hội An, Quảng Nam",
+          "hours": "Đón khách tham quan & trải nghiệm làm nông"
+        },
+        {
+          "type": "Làng nghề",
+          "name": "Làng gốm Thanh Hà",
+          "location": "Phạm Phán, Thanh Hà, Hội An",
+          "hours": "08:00 – 17:30 hàng ngày"
+        },
+        {
+          "type": "Làng nghề",
+          "name": "Làng đúc đồng Phước Kiều",
+          "location": "Điện Phương, Điện Bàn, Quảng Nam",
+          "hours": "07:30 – 17:00 hàng ngày"
+        },
+        {
+          "type": "Làng nghề",
+          "name": "Làng nước mắm Nam Ô & Đá Non Nước",
+          "location": "Liên Chiểu & Ngũ Hành Sơn, Đà Nẵng",
+          "hours": "Mở cửa đón khách quanh năm"
+        }
+      ]
+    },
+    "en": {
+      "title": "Heritage & Craft Village Directory",
+      "items": [
+        {
+          "type": "Museum",
+          "name": "Museum of Cham Sculpture",
+          "location": "02 2/9 Street, Hai Chau, Da Nang",
+          "hours": "07:00 – 17:00 Daily"
+        },
+        {
+          "type": "Museum",
+          "name": "Da Nang Museum",
+          "location": "42 Bach Dang Street, Hai Chau, Da Nang",
+          "hours": "08:00 – 17:00 Daily"
+        },
+        {
+          "type": "Craft Village",
+          "name": "Tra Que Herb Village",
+          "location": "Cam Ha, Hoi An, Quang Nam",
+          "hours": "Open for farm walks & cooking classes"
+        },
+        {
+          "type": "Craft Village",
+          "name": "Thanh Ha Pottery Village",
+          "location": "Pham Phan, Thanh Ha, Hoi An",
+          "hours": "08:00 – 17:30 Daily"
+        },
+        {
+          "type": "Craft Village",
+          "name": "Phuoc Kieu Bronze Casting Village",
+          "location": "Dien Phuong, Dien Ban, Quang Nam",
+          "hours": "07:30 – 17:00 Daily"
+        },
+        {
+          "type": "Craft Village",
+          "name": "Nam O Fish Sauce & Non Nuoc Stone Villages",
+          "location": "Lien Chieu & Ngu Hanh Son, Da Nang",
+          "hours": "Open year-round"
+        }
+      ]
+    }
+  },
+  "form": {
+    "vi": {
+      "newsletterTitle": "Bản tin Di sản & Ẩm thực",
+      "newsletterDesc": "Nhận bài viết chuyên đề hàng tháng về món ngon, lễ hội và chân dung nghệ nhân ba miền.",
+      "emailPlaceholder": "Nhập email của bạn...",
+      "subscribeBtn": "Đăng ký bản tin",
+      "subscribeSuccess": "Cảm ơn bạn đã đồng hành cùng bản tin Di sản Ẩm thực Việt Nam!",
+      "contribTitle": "Gửi tư liệu & Câu chuyện cộng đồng",
+      "contribDesc": "Bạn có công thức gia truyền, hình ảnh xưa hay ký ức về mâm cơm quê? Hãy chia sẻ để cùng lưu giữ.",
+      "namePlaceholder": "Họ và tên / Bút danh",
+      "regionPlaceholder": "Địa phương (VD: Điện Bàn, Hội An, Hà Nội...)",
+      "storyPlaceholder": "Chia sẻ câu chuyện hoặc tư liệu ẩm thực của bạn...",
+      "submitBtn": "Gửi tư liệu đóng góp",
+      "contribSuccess": "Tư liệu của bạn đã được ghi nhận vào kho lưu trữ cộng đồng. Trân trọng cảm ơn!"
+    },
+    "en": {
+      "newsletterTitle": "Heritage & Culinary Dispatch",
+      "newsletterDesc": "Receive monthly editorial essays on regional dishes, seasonal festivals, and artisan portraits.",
+      "emailPlaceholder": "Enter your email address...",
+      "subscribeBtn": "Subscribe",
+      "subscribeSuccess": "Thank you for subscribing to the Vietnam Culinary Heritage dispatch!",
+      "contribTitle": "Contribute Stories & Archival Photos",
+      "contribDesc": "Have a family recipe, vintage photograph, or memory of home cooking? Share it with our living archive.",
+      "namePlaceholder": "Your name or pen name",
+      "regionPlaceholder": "Locality (e.g. Dien Ban, Hoi An, Hanoi...)",
+      "storyPlaceholder": "Share your culinary story or heritage note...",
+      "submitBtn": "Submit Contribution",
+      "contribSuccess": "Your contribution has been recorded in our community archive. Thank you!"
+    }
+  }
+}

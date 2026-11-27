@@ -1,0 +1,144 @@
+{
+  "brand": {
+    "vi": {
+      "title": "Hồn Dấu Xứ Quảng",
+      "subtitle": "Di Sản Ẩm Thực Việt Nam",
+      "edition": "Ấn phẩm Di sản Số · Bắc – Trung – Nam"
+    },
+    "en": {
+      "title": "Essence of Quang Land",
+      "subtitle": "Vietnam Culinary Heritage",
+      "edition": "Digital Heritage Edition · North – Central – South"
+    }
+  },
+  "nav": {
+    "vi": [
+      { "id": "story", "label": "Bản sắc" },
+      { "id": "pillars", "label": "Trụ cột" },
+      { "id": "map", "label": "Bản đồ & Lịch sử" },
+      { "id": "stories", "label": "Nghệ nhân" },
+      { "id": "experience", "label": "Trải nghiệm" }
+    ],
+    "en": [
+      { "id": "story", "label": "Identity" },
+      { "id": "pillars", "label": "Pillars" },
+      { "id": "map", "label": "Map & Timeline" },
+      { "id": "stories", "label": "Artisans" },
+      { "id": "experience", "label": "Experience" }
+    ]
+  },
+  "hero": {
+    "vi": {
+      "kicker": "Chuyên đề Văn hóa & Ẩm thực Việt Nam",
+      "slogan": "Thưởng Thức Di Sản – Chạm Vào Hồn Quê Việt",
+      "subheader": "Hành trình khám phá mỹ vị văn hóa qua góc nhìn Quảng Nam – Đà Nẵng.",
+      "cta": "Khám phá ngay",
+      "slides": [
+        {
+          "src": "/images/hero-miquang.jpg",
+          "caption": "Tô mì Quảng nghi ngút khói bên rổ rau sống Trà Quế và bánh tráng mè giòn rụm"
+        },
+        {
+          "src": "/images/hero-banhtrang.jpg",
+          "caption": "Bánh tráng nướng trên than hồng — thanh âm giòn tan của bếp lửa quê nhà"
+        },
+        {
+          "src": "/images/hero-hoian.jpg",
+          "caption": "Hoàng hôn sông Thu Bồn và phố cổ Hội An rực rỡ sắc đèn lồng"
+        }
+      ]
+    },
+    "en": {
+      "kicker": "Vietnamese Culinary & Cultural Chronicle",
+      "slogan": "Savor the Heritage – Touch the Soul of Vietnam",
+      "subheader": "A cultural gastronomy journey through the lens of Quang Nam – Da Nang.",
+      "cta": "Explore Now",
+      "slides": [
+        {
+          "src": "/images/hero-miquang.jpg",
+          "caption": "Steaming bowl of Mi Quang paired with fresh Tra Que herbs and toasted sesame rice cracker"
+        },
+        {
+          "src": "/images/hero-banhtrang.jpg",
+          "caption": "Rice paper grilled over glowing charcoal embers — the crisp rhythm of a rural hearth"
+        },
+        {
+          "src": "/images/hero-hoian.jpg",
+          "caption": "Dusk over the Thu Bon River and lantern-lit streets of Hoi An Ancient Town"
+        }
+      ]
+    }
+  },
+  "story": {
+    "vi": {
+      "eyebrow": "Phần I · Tổng quan & Bản sắc cốt lõi",
+      "heading": "Triết lý Âm Dương Ngũ Hành trên mâm cơm ba miền",
+      "lead": "Từ vị thanh tao, chuẩn mực của đất Bắc, nét đậm đà cay nồng miền Trung đến sự phóng khoáng ngọt lành phương Nam, ẩm thực Việt là bản giao hưởng của tự nhiên và ký ức.",
+      "paragraphs": [
+        "Trên dải đất hình chữ S, mỗi vùng miền chưng cất khí hậu, thổ nhưỡng và tập quán thành một ngôn ngữ vị giác riêng biệt. Triết lý Âm Dương – Ngũ Hành không nằm trong sách vở mà hiện hữu ngay trong cách người Việt cân bằng tính hàn – nhiệt của nguyên liệu, phối năm sắc – năm vị để nuôi dưỡng thân tâm.",
+        "Giữa dòng chảy ấy, ẩm thực Quảng Nam – Đà Nẵng đứng như một nốt trầm mộc mạc, thẳng thắn mà mặn mòi khó quên. Không cầu kỳ kiểu cách cung đình, món ăn xứ Quảng giữ trọn cái chất chân thành của đất cày lên sỏi đá, của nước mắm Nam Ô đậm vị biển Đông, lá rau Trà Quế thơm nồng và tiếng bánh tráng bẻ giòn tan bên mâm cơm sum họp."
+      ],
+      "counters": [
+        {
+          "value": 4000,
+          "suffix": "+",
+          "label": "Năm bề dày văn hóa & ẩm thực",
+          "detail": "Tiếp biến từ văn hóa Đông Sơn, Sa Huỳnh – Chăm Pa đến Đại Việt"
+        },
+        {
+          "value": 3000,
+          "suffix": "+",
+          "label": "Món ăn dân gian & cung đình",
+          "detail": "Trải dài từ đồng bằng Bắc Bộ, duyên hải miền Trung tới miệt vườn Nam Bộ"
+        },
+        {
+          "value": 54,
+          "suffix": "",
+          "label": "Dân tộc anh em góp vị",
+          "detail": "Làm giàu kho tàng gia vị rừng, thảo mộc và kỹ nghệ lên men bản địa"
+        },
+        {
+          "value": 10,
+          "suffix": "+",
+          "label": "Làng nghề ẩm thực xứ Quảng",
+          "detail": "Bánh tráng Túy Loan, Mắm Nam Ô, Rau Trà Quế, Mì Phú Chiêm..."
+        }
+      ]
+    },
+    "en": {
+      "eyebrow": "Part I · Introduction & Core Identity",
+      "heading": "Yin-Yang & Five Elements across Vietnam's Three Regions",
+      "lead": "From the refined restraint of the North and the bold spice of the Central coast to the generous sweetness of the South, Vietnamese cuisine is a living symphony of land and memory.",
+      "paragraphs": [
+        "Across Vietnam, climate, soil, and history distill into three distinct culinary dialects. The philosophy of Yin-Yang and the Five Elements lives not in textbooks, but in everyday kitchens—balancing warming and cooling ingredients, five colors, and five flavors to nourish both body and spirit.",
+        "At the heart of this tapestry, Quang Nam – Da Nang stands apart for its rustic, straightforward, and deeply savory character. Unpretentious yet soulful, Quang cuisine honors humble harvests: coastal Nam O fish sauce, fragrant Tra Que herbs, forest chili, and the unmistakable snap of toasted rice paper."
+      ],
+      "counters": [
+        {
+          "value": 4000,
+          "suffix": "+",
+          "label": "Years of Culinary Heritage",
+          "detail": "Woven from Dong Son, Sa Huynh – Champa, and Dai Viet traditions"
+        },
+        {
+          "value": 3000,
+          "suffix": "+",
+          "label": "Folk & Royal Dishes",
+          "detail": "Spanning Northern deltas, Central coasts, and Southern waterways"
+        },
+        {
+          "value": 54,
+          "suffix": "",
+          "label": "Ethnic Communities",
+          "detail": "Enriching the nation with wild forest spices and fermentation arts"
+        },
+        {
+          "value": 10,
+          "suffix": "+",
+          "label": "Quang Craft Food Villages",
+          "detail": "Tuy Loan rice paper, Nam O fish sauce, Tra Que herbs, Phu Chiem noodles..."
+        }
+      ]
+    }
+  }
+}
