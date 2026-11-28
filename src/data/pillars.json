@@ -26,17 +26,20 @@
               {
                 "name": "Mì Quảng (Tôm thịt · Cá lóc · Gà ta)",
                 "tag": "Linh hồn xứ Quảng",
-                "desc": "Sợi mì tráng tay dẻo mềm nhuộm nghệ vàng, chan nước nhưn sâm sấp đậm đà từ tôm đất, thịt ba chỉ, cá lóc đồng hay gà ta thả vườn, ăn kèm đậu phộng rang và bánh tráng mè."
+                "desc": "Sợi mì tráng tay dẻo mềm nhuộm nghệ vàng, chan nước nhưn sâm sấp đậm đà từ tôm đất, thịt ba chỉ, cá lóc đồng hay gà ta thả vườn, ăn kèm đậu phộng rang và bánh tráng mè.",
+                "image": "/images/hero-miquang.jpg"
               },
               {
                 "name": "Cao Lầu Hội An",
                 "tag": "Di sản phố Hội",
-                "desc": "Sợi mì vàng ươm ngâm nước tro Cù Lao Chàm và nước giếng Bá Lễ, phối cùng thịt xá xíu, da heo chiên giòn và rau sống Trà Quế."
+                "desc": "Sợi mì vàng ươm ngâm nước tro Cù Lao Chàm và nước giếng Bá Lễ, phối cùng thịt xá xíu, da heo chiên giòn và rau sống Trà Quế.",
+                "image": "/images/food/cao-lau.jpg"
               },
               {
                 "name": "Bánh tráng cuốn thịt heo hai đầu da",
                 "tag": "Đặc sản Đà Nẵng",
-                "desc": "Thịt heo luộc cắt lát mỏng giữ nguyên hai đầu da dẻo béo, cuốn cùng bánh tráng Đại Lộc, mì ướt, rau rừng và chấm mắm nêm dậy mùi thơm."
+                "desc": "Thịt heo luộc cắt lát mỏng giữ nguyên hai đầu da dẻo béo, cuốn cùng bánh tráng Đại Lộc, mì ướt, rau rừng và chấm mắm nêm dậy mùi thơm.",
+                "image": "/images/food/bun-thit-nuong.jpg"
               },
               {
                 "name": "Cơm gà Hội An",
@@ -86,17 +89,20 @@
               {
                 "name": "Phở Bắc · Bún thang Hà Nội",
                 "tag": "Miền Bắc",
-                "desc": "Đề cao sự tinh tế, nước dùng trong vắt, gia vị thảo quả – hoa hồi chừng mực, tôn vinh vị ngọt tự nhiên."
+                "desc": "Đề cao sự tinh tế, nước dùng trong vắt, gia vị thảo quả – hoa hồi chừng mực, tôn vinh vị ngọt tự nhiên.",
+                "image": "/images/food/pho.jpg"
               },
               {
                 "name": "Bún bò Huế · Mì Quảng",
                 "tag": "Miền Trung",
-                "desc": "Đậm đà, cay nồng và sâu sắc, kết tinh từ nắng gió duyên hải và ký ức giao thoa văn hóa."
+                "desc": "Đậm đà, cay nồng và sâu sắc, kết tinh từ nắng gió duyên hải và ký ức giao thoa văn hóa.",
+                "image": "/images/hero-miquang.jpg"
               },
               {
                 "name": "Cơm tấm · Hủ tiếu Nam Bộ",
                 "tag": "Miền Nam",
-                "desc": "Phóng khoáng, ngọt hậu nước dừa và giàu sản vật sông nước phù sa Cửu Long."
+                "desc": "Phóng khoáng, ngọt hậu nước dừa và giàu sản vật sông nước phù sa Cửu Long.",
+                "image": "/images/food/com-tam.jpg"
               }
             ]
           }
@@ -114,17 +120,20 @@
               {
                 "name": "Mi Quang (Shrimp & Pork · Snakehead Fish · Free-range Chicken)",
                 "tag": "Soul of Quang Land",
-                "desc": "Hand-steamed turmeric rice noodles bathed in a concentrated, shallow broth, topped with roasted peanuts, sesame rice cracker, and fresh Tra Que greens."
+                "desc": "Hand-steamed turmeric rice noodles bathed in a concentrated, shallow broth, topped with roasted peanuts, sesame rice cracker, and fresh Tra Que greens.",
+                "image": "/images/hero-miquang.jpg"
               },
               {
                 "name": "Cao Lau Hoi An",
                 "tag": "Ancient Port Heritage",
-                "desc": "Chewy amber noodles crafted with Cu Lao Cham wood ash and Ba Le well water, layered with char siu pork, crispy pork crackling, and local herbs."
+                "desc": "Chewy amber noodles crafted with Cu Lao Cham wood ash and Ba Le well water, layered with char siu pork, crispy pork crackling, and local herbs.",
+                "image": "/images/food/cao-lau.jpg"
               },
               {
                 "name": "Sliced Pork Rolled in Rice Paper (Banh Trang Cuon Thit Heo)",
                 "tag": "Da Nang Classic",
-                "desc": "Tender boiled pork with skin on both ends, wrapped in Dai Loc rice paper with wet noodles, wild herbs, and pungent fermented anchovy sauce."
+                "desc": "Tender boiled pork with skin on both ends, wrapped in Dai Loc rice paper with wet noodles, wild herbs, and pungent fermented anchovy sauce.",
+                "image": "/images/food/bun-thit-nuong.jpg"
               },
               {
                 "name": "Hoi An Chicken Rice (Com Ga)",
@@ -174,17 +183,20 @@
               {
                 "name": "Northern Pho · Bun Thang",
                 "tag": "North",
-                "desc": "Refined restraint, crystal-clear broths, and delicate aromatics honoring natural sweetness."
+                "desc": "Refined restraint, crystal-clear broths, and delicate aromatics honoring natural sweetness.",
+                "image": "/images/food/pho.jpg"
               },
               {
                 "name": "Central Bun Bo Hue · Mi Quang",
                 "tag": "Central",
-                "desc": "Bold, spiced, and deeply savory—forged by coastal winds and historic cultural crossroads."
+                "desc": "Bold, spiced, and deeply savory—forged by coastal winds and historic cultural crossroads.",
+                "image": "/images/hero-miquang.jpg"
               },
               {
                 "name": "Southern Com Tam · Hu Tieu",
                 "tag": "South",
-                "desc": "Generous, coconut-kissed, and brimming with Mekong Delta harvests."
+                "desc": "Generous, coconut-kissed, and brimming with Mekong Delta harvests.",
+                "image": "/images/food/com-tam.jpg"
               }
             ]
           }
@@ -428,5 +440,109 @@
         ]
       }
     }
-  ]
+  ],
+  "gallery": {
+    "vi": {
+      "title": "Thư viện Ảnh Mỹ vị Ba Miền",
+      "subtitle": "Những khoảnh khắc ẩm thực chân thực từ Bắc chí Nam — từ gánh phở sớm, mâm bún đậu, tô cao lầu phố Hội đến đĩa cơm tấm và tô hủ tiếu phương Nam.",
+      "items": [
+        {
+          "src": "/images/food/pho.jpg",
+          "title": "Phở bò Bắc Bộ",
+          "region": "Miền Bắc"
+        },
+        {
+          "src": "/images/food/bun-dau.jpg",
+          "title": "Bún đậu mắm tôm",
+          "region": "Miền Bắc"
+        },
+        {
+          "src": "/images/food/bun-rieu.jpg",
+          "title": "Bún riêu cua đồng",
+          "region": "Bắc – Trung"
+        },
+        {
+          "src": "/images/food/cao-lau.jpg",
+          "title": "Cao Lầu Hội An",
+          "region": "Xứ Quảng"
+        },
+        {
+          "src": "/images/hero-miquang.jpg",
+          "title": "Mì Quảng tôm thịt",
+          "region": "Xứ Quảng"
+        },
+        {
+          "src": "/images/food/bun-thit-nuong.jpg",
+          "title": "Bún thịt nướng",
+          "region": "Trung – Nam"
+        },
+        {
+          "src": "/images/food/com-tam.jpg",
+          "title": "Cơm tấm sườn bì chả",
+          "region": "Miền Nam"
+        },
+        {
+          "src": "/images/food/hu-tieu.jpg",
+          "title": "Hủ tiếu Nam Bộ",
+          "region": "Miền Nam"
+        },
+        {
+          "src": "/images/food/com-cuon.jpg",
+          "title": "Món cuốn & Cơm cuộn dân dã",
+          "region": "Đương đại"
+        }
+      ]
+    },
+    "en": {
+      "title": "Three-Region Culinary Photo Gallery",
+      "subtitle": "Authentic gastronomic moments from North to South — from steaming Northern Pho and Bun Dau to Hoi An Cao Lau, Southern Com Tam, and Hu Tieu.",
+      "items": [
+        {
+          "src": "/images/food/pho.jpg",
+          "title": "Northern Beef Pho",
+          "region": "North"
+        },
+        {
+          "src": "/images/food/bun-dau.jpg",
+          "title": "Bun Dau Mam Tom",
+          "region": "North"
+        },
+        {
+          "src": "/images/food/bun-rieu.jpg",
+          "title": "Crab Noodle Soup (Bun Rieu)",
+          "region": "North – Central"
+        },
+        {
+          "src": "/images/food/cao-lau.jpg",
+          "title": "Cao Lau Hoi An",
+          "region": "Quang Land"
+        },
+        {
+          "src": "/images/hero-miquang.jpg",
+          "title": "Mi Quang Noodles",
+          "region": "Quang Land"
+        },
+        {
+          "src": "/images/food/bun-thit-nuong.jpg",
+          "title": "Grilled Pork Vermicelli",
+          "region": "Central – South"
+        },
+        {
+          "src": "/images/food/com-tam.jpg",
+          "title": "Southern Broken Rice (Com Tam)",
+          "region": "South"
+        },
+        {
+          "src": "/images/food/hu-tieu.jpg",
+          "title": "Southern Hu Tieu",
+          "region": "South"
+        },
+        {
+          "src": "/images/food/com-cuon.jpg",
+          "title": "Savory Rolled Rice",
+          "region": "Contemporary"
+        }
+      ]
+    }
+  }
 }

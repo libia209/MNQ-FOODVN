@@ -34,7 +34,7 @@
         "dishes": ["Hanoi Beef Pho", "Bun Cha", "Cha Ca La Vong", "Vong Village Green Rice"],
         "story": "Rooted in ancient wet-rice civilization, Northern cuisine prizes clarity, restraint, and delicate aromatic balance."
       },
-      "image": "/images/hero-miquang.jpg"
+      "image": "/images/food/pho.jpg"
     },
     {
       "id": "quang",
@@ -71,7 +71,7 @@
         "dishes": ["Broken Rice (Com Tam)", "Hu Tieu", "Fermented Fish Hotpot", "Mekong Crispy Crepes"],
         "story": "Generous and vibrant, embracing fresh coconut sweetness, tropical herbs, and bountiful river harvests."
       },
-      "image": "/images/hero-banhtrang.jpg"
+      "image": "/images/food/com-tam.jpg"
     }
   ],
   "quangPoints": [
@@ -97,7 +97,7 @@
       "id": "hoian",
       "x": 255,
       "y": 185,
-      "image": "/images/hero-hoian.jpg",
+      "image": "/images/food/cao-lau.jpg",
       "vi": {
         "name": "Hội An",
         "subtitle": "Thương cảng cổ & Làng rau Trà Quế",

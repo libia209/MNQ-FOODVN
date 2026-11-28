@@ -1,27 +1,5 @@
 import type { Metadata } from "next";
-import { Playfair_Display, Merriweather, Be_Vietnam_Pro } from "next/font/google";
 import "./globals.css";
-
-const playfair = Playfair_Display({
-  subsets: ["latin", "vietnamese"],
-  weight: ["400", "600", "700", "800"],
-  variable: "--font-playfair",
-  display: "swap",
-});
-
-const merriweather = Merriweather({
-  subsets: ["latin", "vietnamese"],
-  weight: ["300", "400", "700"],
-  variable: "--font-merriweather",
-  display: "swap",
-});
-
-const beVietnam = Be_Vietnam_Pro({
-  subsets: ["latin", "vietnamese"],
-  weight: ["300", "400", "500", "600", "700"],
-  variable: "--font-be-vietnam",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: "Di Sản Ẩm Thực Việt Nam & Hồn Dấu Xứ Quảng",
@@ -43,10 +21,19 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="vi"
-      className={`${playfair.variable} ${merriweather.variable} ${beVietnam.variable}`}
-    >
+    <html lang="vi">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Playfair+Display:wght@400;600;700;800&display=swap"
+          rel="stylesheet"
+        />
+      </head>
       <body className="font-sans bg-ivory text-ink antialiased overflow-x-hidden">
         {children}
       </body>

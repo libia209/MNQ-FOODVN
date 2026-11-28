@@ -3,6 +3,12 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --font-playfair: "Playfair Display", Georgia, serif;
+    --font-merriweather: "Merriweather", Georgia, serif;
+    --font-be-vietnam: "Be Vietnam Pro", system-ui, sans-serif;
+  }
+
   html {
     scroll-behavior: smooth;
     background-color: #FDFBF7;

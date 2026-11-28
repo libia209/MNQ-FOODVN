@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Utensils, Landmark, Sparkles, Music } from "lucide-react";
+import { Utensils, Landmark, Sparkles, Music, Camera } from "lucide-react";
 import pillarsData from "@/data/pillars.json";
 import type { Locale } from "./Navbar";
 
@@ -13,9 +13,17 @@ const iconMap: Record<string, React.ReactNode> = {
   arts: <Music className="w-4 h-4" aria-hidden="true" />,
 };
 
+interface PillarItem {
+  name: string;
+  tag: string;
+  desc: string;
+  image?: string;
+}
+
 export default function CulturalPillars({ locale }: { locale: Locale }) {
   const [activeId, setActiveId] = useState(pillarsData.pillars[0].id);
   const section = pillarsData.section[locale];
+  const gallery = pillarsData.gallery[locale];
   const activePillar =
     pillarsData.pillars.find((p) => p.id === activeId) ??
     pillarsData.pillars[0];
@@ -100,21 +108,33 @@ export default function CulturalPillars({ locale }: { locale: Locale }) {
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-                  {group.items.map((item) => (
+                  {(group.items as PillarItem[]).map((item) => (
                     <article
                       key={item.name}
-                      className="bg-ivory border border-terracotta/15 p-6 rounded-sm hover:border-terracotta/45 transition-colors flex flex-col justify-between"
+                      className="bg-ivory border border-terracotta/15 rounded-sm hover:border-terracotta/45 transition-colors flex flex-col overflow-hidden group"
                     >
-                      <div>
-                        <span className="inline-block text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-2">
-                          {item.tag}
-                        </span>
-                        <h5 className="font-serif font-bold text-lg text-ink mb-2.5 leading-snug">
-                          {item.name}
-                        </h5>
-                        <p className="text-sm text-ink-muted leading-relaxed">
-                          {item.desc}
-                        </p>
+                      {item.image && (
+                        <div className="h-44 w-full overflow-hidden bg-coconut">
+                          <img
+                            src={item.image}
+                            alt={item.name}
+                            loading="lazy"
+                            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                          />
+                        </div>
+                      )}
+                      <div className="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                          <span className="inline-block text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-2">
+                            {item.tag}
+                          </span>
+                          <h5 className="font-serif font-bold text-lg text-ink mb-2.5 leading-snug">
+                            {item.name}
+                          </h5>
+                          <p className="text-sm text-ink-muted leading-relaxed">
+                            {item.desc}
+                          </p>
+                        </div>
                       </div>
                     </article>
                   ))}
@@ -123,6 +143,54 @@ export default function CulturalPillars({ locale }: { locale: Locale }) {
             ))}
           </motion.div>
         </AnimatePresence>
+
+        {/* Three-Region Culinary Photo Gallery */}
+        <div className="mt-16 pt-12 border-t border-terracotta/20">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+            <div>
+              <span className="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.2em] text-terracotta font-semibold mb-2">
+                <Camera className="w-4 h-4" aria-hidden="true" />
+                {locale === "vi" ? "Tư liệu hình ảnh" : "Visual Archive"}
+              </span>
+              <h3 className="font-serif font-bold text-2xl sm:text-3xl text-ink">
+                {gallery.title}
+              </h3>
+            </div>
+            <p className="text-sm text-ink-muted max-w-xl leading-relaxed">
+              {gallery.subtitle}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-3 gap-4">
+            {gallery.items.map((photo, idx) => (
+              <motion.figure
+                key={photo.src}
+                initial={{ opacity: 0, y: 14 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-40px" }}
+                transition={{ duration: 0.4, delay: idx * 0.05 }}
+                className="group relative overflow-hidden rounded-sm border border-terracotta/20 bg-ivory"
+              >
+                <div className="aspect-[4/3] overflow-hidden bg-coconut">
+                  <img
+                    src={photo.src}
+                    alt={photo.title}
+                    loading="lazy"
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                </div>
+                <figcaption className="p-3 sm:p-4 flex items-center justify-between gap-2 bg-ivory">
+                  <span className="font-serif font-bold text-sm sm:text-base text-ink leading-snug">
+                    {photo.title}
+                  </span>
+                  <span className="text-[11px] uppercase tracking-[0.14em] text-terracotta font-semibold shrink-0">
+                    {photo.region}
+                  </span>
+                </figcaption>
+              </motion.figure>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );
