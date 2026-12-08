@@ -2,9 +2,11 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Utensils, Landmark, Sparkles, Music, Camera } from "lucide-react";
+import { Utensils, Landmark, Sparkles, Music, Camera, ArrowRight } from "lucide-react";
 import pillarsData from "@/data/pillars.json";
+import InteractiveKeyword from "./InteractiveKeyword";
 import type { Locale } from "./Navbar";
+import type { DetailDrawerData } from "./DetailDrawer";
 
 const iconMap: Record<string, React.ReactNode> = {
   cuisine: <Utensils className="w-4 h-4" aria-hidden="true" />,
@@ -18,9 +20,26 @@ interface PillarItem {
   tag: string;
   desc: string;
   image?: string;
+  kind?: "dish" | "ingredient";
+  story?: string;
+  ingredients?: { name: string; role: string }[];
+  tips?: string;
+  places?: { name: string; address: string }[];
+  terroir?: string;
+  process?: string;
+  pairings?: string[];
+  mapsQuery?: string;
 }
 
-export default function CulturalPillars({ locale }: { locale: Locale }) {
+interface CulturalPillarsProps {
+  locale: Locale;
+  onSelectDetail: (data: DetailDrawerData) => void;
+}
+
+export default function CulturalPillars({
+  locale,
+  onSelectDetail,
+}: CulturalPillarsProps) {
   const [activeId, setActiveId] = useState(pillarsData.pillars[0].id);
   const section = pillarsData.section[locale];
   const gallery = pillarsData.gallery[locale];
@@ -29,10 +48,27 @@ export default function CulturalPillars({ locale }: { locale: Locale }) {
     pillarsData.pillars[0];
   const content = activePillar[locale];
 
+  const handleCardClick = (item: PillarItem) => {
+    onSelectDetail({
+      kind: item.kind === "ingredient" ? "ingredient" : "dish",
+      title: item.name,
+      tag: item.tag,
+      image: item.image,
+      story: item.story || item.desc,
+      ingredients: item.ingredients,
+      tips: item.tips,
+      places: item.places,
+      terroir: item.terroir,
+      process: item.process,
+      pairings: item.pairings,
+      mapsQuery: item.mapsQuery,
+    });
+  };
+
   return (
     <section
       id="pillars"
-      className="py-20 md:py-28 bg-coconut/60 border-b border-terracotta/15"
+      className="py-16 md:py-24 bg-coconut/60 border-b border-terracotta/15"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mb-10">
@@ -84,7 +120,7 @@ export default function CulturalPillars({ locale }: { locale: Locale }) {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.35 }}
-            className="space-y-10"
+            className="space-y-12"
           >
             <div className="bg-ivory border border-terracotta/15 p-6 sm:p-8 rounded-sm">
               <span className="inline-block text-[11px] uppercase tracking-[0.2em] font-semibold px-3 py-1 bg-indigo/10 text-indigo rounded-sm mb-3">
@@ -93,8 +129,44 @@ export default function CulturalPillars({ locale }: { locale: Locale }) {
               <h3 className="font-serif font-bold text-2xl sm:text-3xl text-ink mb-3">
                 {content.title}
               </h3>
-              <p className="text-ink-muted leading-relaxed max-w-4xl">
+              <p className="text-ink-muted leading-relaxed max-w-3xl">
                 {content.intro}
+                {activePillar.id === "cuisine" && locale === "vi" && (
+                  <>
+                    {" "}
+                    Đặc biệt, sợi Cao Lầu không thể tách rời{" "}
+                    <InteractiveKeyword
+                      term="nước tro Cù Lao Chàm"
+                      category="Bí quyết phố Hội"
+                      explanation="Tro củi từ đảo Cù Lao Chàm chứa độ kiềm tự nhiên giúp hạt gạo ngâm nở vừa, tạo sắc vàng ươm và độ dai giòn đặc trưng cho sợi Cao Lầu."
+                    />{" "}
+                    cùng mạch nước mát lành từ{" "}
+                    <InteractiveKeyword
+                      term="giếng Bá Lễ"
+                      category="Di tích Hội An"
+                      explanation="Giếng cổ Chăm Pa hàng trăm năm tuổi tại kiệt Trần Hưng Đạo (Hội An), nổi tiếng với nguồn nước ngọt thanh không phèn dùng để nhào bột Cao Lầu."
+                    />
+                    .
+                  </>
+                )}
+                {activePillar.id === "cuisine" && locale === "en" && (
+                  <>
+                    {" "}
+                    Notably, Hoi An Cao Lau relies on{" "}
+                    <InteractiveKeyword
+                      term="Cu Lao Cham wood ash"
+                      category="Hoi An Craft"
+                      explanation="Natural alkaline lye made from island wood ash gives Cao Lau noodles their signature amber hue and springy bite."
+                    />{" "}
+                    and mineral water drawn from the ancient{" "}
+                    <InteractiveKeyword
+                      term="Ba Le well"
+                      category="Heritage Well"
+                      explanation="A centuries-old Champa-era brick well in Hoi An prized for its pure, sweet water used exclusively in Cao Lau dough."
+                    />
+                    .
+                  </>
+                )}
               </p>
             </div>
 
@@ -107,11 +179,21 @@ export default function CulturalPillars({ locale }: { locale: Locale }) {
                   <div className="flex-1 editorial-rule" />
                 </div>
 
+                {/* Progressive Disclosure Layer 1 Cards */}
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
                   {(group.items as PillarItem[]).map((item) => (
                     <article
                       key={item.name}
-                      className="bg-ivory border border-terracotta/15 rounded-sm hover:border-terracotta/45 transition-colors flex flex-col overflow-hidden group"
+                      onClick={() => handleCardClick(item)}
+                      onKeyDown={(e) => {
+                        if (e.key === "Enter" || e.key === " ") {
+                          e.preventDefault();
+                          handleCardClick(item);
+                        }
+                      }}
+                      tabIndex={0}
+                      role="button"
+                      className="cursor-pointer bg-ivory border border-terracotta/15 rounded-sm hover:border-terracotta/55 hover:-translate-y-1 hover:shadow-md transition-all duration-300 flex flex-col overflow-hidden group focus:outline-none focus-visible:ring-2 focus-visible:ring-terracotta"
                     >
                       {item.image && (
                         <div className="h-44 w-full overflow-hidden bg-coconut">
@@ -119,22 +201,29 @@ export default function CulturalPillars({ locale }: { locale: Locale }) {
                             src={item.image}
                             alt={item.name}
                             loading="lazy"
-                            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                            className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                           />
                         </div>
                       )}
-                      <div className="p-6 flex-1 flex flex-col justify-between">
+                      <div className="p-5 flex-1 flex flex-col justify-between gap-4">
                         <div>
-                          <span className="inline-block text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-2">
+                          <span className="inline-block text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-1.5">
                             {item.tag}
                           </span>
-                          <h5 className="font-serif font-bold text-lg text-ink mb-2.5 leading-snug">
+                          <h5 className="font-serif font-bold text-lg text-ink mb-2 leading-snug">
                             {item.name}
                           </h5>
-                          <p className="text-sm text-ink-muted leading-relaxed">
+                          <p className="text-sm text-ink-muted leading-relaxed line-clamp-2">
                             {item.desc}
                           </p>
                         </div>
+
+                        <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-terracotta group-hover:translate-x-1 transition-transform">
+                          <span>
+                            {locale === "vi" ? "Xem chi tiết" : "View details"}
+                          </span>
+                          <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                        </span>
                       </div>
                     </article>
                   ))}
@@ -169,14 +258,24 @@ export default function CulturalPillars({ locale }: { locale: Locale }) {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-40px" }}
                 transition={{ duration: 0.4, delay: idx * 0.05 }}
-                className="group relative overflow-hidden rounded-sm border border-terracotta/20 bg-ivory"
+                onClick={() =>
+                  onSelectDetail({
+                    kind: "dish",
+                    title: photo.title,
+                    tag: photo.region,
+                    image: photo.src,
+                    story: gallery.subtitle,
+                    mapsQuery: `${photo.title} Việt Nam`,
+                  })
+                }
+                className="cursor-pointer group relative overflow-hidden rounded-sm border border-terracotta/20 bg-ivory hover:-translate-y-1 hover:shadow-md transition-all duration-300"
               >
                 <div className="aspect-[4/3] overflow-hidden bg-coconut">
                   <img
                     src={photo.src}
                     alt={photo.title}
                     loading="lazy"
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                   />
                 </div>
                 <figcaption className="p-3 sm:p-4 flex items-center justify-between gap-2 bg-ivory">

@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
 import siteData from "@/data/site.json";
+import InteractiveKeyword from "./InteractiveKeyword";
 import type { Locale } from "./Navbar";
 
 function AnimatedCounter({
@@ -51,7 +52,7 @@ export default function StorySection({ locale }: { locale: Locale }) {
   return (
     <section
       id="story"
-      className="py-20 md:py-28 bg-ivory bg-paper-grain border-b border-terracotta/15"
+      className="py-16 md:py-24 bg-ivory bg-paper-grain border-b border-terracotta/15"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
@@ -61,7 +62,7 @@ export default function StorySection({ locale }: { locale: Locale }) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.7 }}
-            className="lg:col-span-7"
+            className="lg:col-span-7 max-w-3xl"
           >
             <p className="text-xs uppercase tracking-[0.22em] text-terracotta font-semibold mb-3">
               {story.eyebrow}
@@ -74,14 +75,28 @@ export default function StorySection({ locale }: { locale: Locale }) {
             </p>
 
             <div className="space-y-5 text-ink-muted leading-relaxed text-base sm:text-[17px]">
-              {story.paragraphs.map((p, idx) => (
-                <p
-                  key={idx}
-                  className={idx === 0 ? "editorial-dropcap" : undefined}
-                >
-                  {p}
+              {locale === "vi" ? (
+                <p className="editorial-dropcap">
+                  Trên dải đất hình chữ S, mỗi vùng miền chưng cất khí hậu, thổ nhưỡng và tập quán thành một ngôn ngữ vị giác riêng biệt. Triết lý{" "}
+                  <InteractiveKeyword
+                    term="Âm Dương – Ngũ Hành"
+                    category="Triết lý ẩm thực"
+                    explanation="Nguyên lý cân bằng tính hàn – nhiệt của nguyên liệu và hài hòa 5 sắc (trắng, xanh, đen, đỏ, vàng) – 5 vị (mặn, chua, đắng, cay, ngọt) trong mâm cơm Việt."
+                  />{" "}
+                  không nằm trong sách vở mà hiện hữu ngay trong cách người Việt phối gia vị để nuôi dưỡng thân tâm.
                 </p>
-              ))}
+              ) : (
+                <p className="editorial-dropcap">
+                  Across Vietnam, climate, soil, and history distill into three distinct culinary dialects. The philosophy of{" "}
+                  <InteractiveKeyword
+                    term="Yin-Yang & Five Elements"
+                    category="Culinary Philosophy"
+                    explanation="The living principle of balancing cooling and warming ingredients alongside five colors and five flavors (salty, sour, bitter, spicy, sweet) in every meal."
+                  />{" "}
+                  lives not in textbooks, but in everyday kitchens to nourish both body and spirit.
+                </p>
+              )}
+              <p>{story.paragraphs[1]}</p>
             </div>
           </motion.div>
 

@@ -25,13 +25,23 @@
       "vi": {
         "name": "Miền Bắc",
         "subtitle": "Cái nôi văn minh sông Hồng",
-        "dishes": ["Phở bò Hà Nội", "Bún chả", "Chả cá Lã Vọng", "Cốm làng Vòng"],
+        "dishes": [
+          "Phở bò Hà Nội",
+          "Bún chả",
+          "Chả cá Lã Vọng",
+          "Cốm làng Vòng"
+        ],
         "story": "Nơi định hình nền văn minh lúa nước lâu đời, đề cao sự cân bằng tinh tế, nước dùng trong thanh và gia vị chừng mực."
       },
       "en": {
         "name": "Northern Vietnam",
         "subtitle": "Cradle of Red River Civilization",
-        "dishes": ["Hanoi Beef Pho", "Bun Cha", "Cha Ca La Vong", "Vong Village Green Rice"],
+        "dishes": [
+          "Hanoi Beef Pho",
+          "Bun Cha",
+          "Cha Ca La Vong",
+          "Vong Village Green Rice"
+        ],
         "story": "Rooted in ancient wet-rice civilization, Northern cuisine prizes clarity, restraint, and delicate aromatic balance."
       },
       "image": "/images/food/pho.jpg"
@@ -44,13 +54,23 @@
       "vi": {
         "name": "Quảng Nam – Đà Nẵng",
         "subtitle": "Tâm điểm di sản Xứ Quảng",
-        "dishes": ["Mì Quảng", "Cao Lầu Hội An", "Bánh tráng cuốn thịt heo", "Bún chả cá"],
+        "dishes": [
+          "Mì Quảng",
+          "Cao Lầu Hội An",
+          "Bánh tráng cuốn thịt heo",
+          "Bún chả cá"
+        ],
         "story": "Vùng đất giao thoa Sa Huỳnh – Chăm Pa – Đại Việt, kết tinh nên bản sắc ẩm thực mộc mạc, thẳng thắn và mặn mòi."
       },
       "en": {
         "name": "Quang Nam – Da Nang",
         "subtitle": "The Cultural & Culinary Epicenter",
-        "dishes": ["Mi Quang", "Cao Lau Hoi An", "Pork Rice Paper Rolls", "Fishcake Noodle Soup"],
+        "dishes": [
+          "Mi Quang",
+          "Cao Lau Hoi An",
+          "Pork Rice Paper Rolls",
+          "Fishcake Noodle Soup"
+        ],
         "story": "A historic crossroads of Sa Huynh, Champa, and Dai Viet cultures yielding rustic, bold, and deeply savory gastronomy."
       },
       "image": "/images/hero-hoian.jpg"
@@ -62,13 +82,23 @@
       "vi": {
         "name": "Miền Nam",
         "subtitle": "Miệt vườn phù sa Cửu Long",
-        "dishes": ["Cơm tấm sườn bì chả", "Hủ tiếu Nam Vang", "Lẩu mắm", "Bánh xèo miền Tây"],
+        "dishes": [
+          "Cơm tấm sườn bì chả",
+          "Hủ tiếu Nam Vang",
+          "Lẩu mắm",
+          "Bánh xèo miền Tây"
+        ],
         "story": "Phóng khoáng và giàu sản vật sông nước, ưa chuộng vị ngọt thanh của nước dừa tươi và sắc màu thảo mộc."
       },
       "en": {
         "name": "Southern Vietnam",
         "subtitle": "Mekong Alluvial Abundance",
-        "dishes": ["Broken Rice (Com Tam)", "Hu Tieu", "Fermented Fish Hotpot", "Mekong Crispy Crepes"],
+        "dishes": [
+          "Broken Rice (Com Tam)",
+          "Hu Tieu",
+          "Fermented Fish Hotpot",
+          "Mekong Crispy Crepes"
+        ],
         "story": "Generous and vibrant, embracing fresh coconut sweetness, tropical herbs, and bountiful river harvests."
       },
       "image": "/images/food/com-tam.jpg"
@@ -83,13 +113,21 @@
       "vi": {
         "name": "Đà Nẵng",
         "subtitle": "Thành phố biển & Làng mắm Nam Ô",
-        "dishes": ["Bún chả cá Đà Nẵng", "Bánh tráng cuốn thịt heo", "Gỏi cá Nam Ô"],
+        "dishes": [
+          "Bún chả cá Đà Nẵng",
+          "Bánh tráng cuốn thịt heo",
+          "Gỏi cá Nam Ô"
+        ],
         "story": "Cửa ngõ biển Đông hội tụ nghề chài lưới truyền thống Nam Ô hơn 400 năm cùng nhịp sống đô thị bên sông Hàn và bán đảo Sơn Trà."
       },
       "en": {
         "name": "Da Nang",
         "subtitle": "Coastal City & Nam O Fish Sauce Village",
-        "dishes": ["Da Nang Fishcake Noodle Soup", "Pork Rice Paper Rolls", "Nam O Raw Herring Salad"],
+        "dishes": [
+          "Da Nang Fishcake Noodle Soup",
+          "Pork Rice Paper Rolls",
+          "Nam O Raw Herring Salad"
+        ],
         "story": "A vibrant coastal gateway uniting 400-year-old Nam O fishing traditions with Han River life and Son Tra Peninsula."
       }
     },
@@ -101,13 +139,23 @@
       "vi": {
         "name": "Hội An",
         "subtitle": "Thương cảng cổ & Làng rau Trà Quế",
-        "dishes": ["Cao Lầu Hội An", "Cơm gà Hội An", "Bánh bao bánh vạc", "Chè bắp Cẩm Nam"],
+        "dishes": [
+          "Cao Lầu Hội An",
+          "Cơm gà Hội An",
+          "Bánh bao bánh vạc",
+          "Chè bắp Cẩm Nam"
+        ],
         "story": "Thương cảng quốc tế thế kỷ XVII–XVIII để lại di sản kiến trúc phố cổ, làng gốm Thanh Hà và hương vị giao thoa Việt – Hoa – Nhật."
       },
       "en": {
         "name": "Hoi An",
         "subtitle": "Ancient Trading Port & Tra Que Herbs",
-        "dishes": ["Cao Lau", "Hoi An Chicken Rice", "White Rose Dumplings", "Cam Nam Corn Sweet Soup"],
+        "dishes": [
+          "Cao Lau",
+          "Hoi An Chicken Rice",
+          "White Rose Dumplings",
+          "Cam Nam Corn Sweet Soup"
+        ],
         "story": "The 17th–18th century international port left behind ochre shophouses, Thanh Ha pottery, and a remarkable Vietnamese-Chinese-Japanese culinary synthesis."
       }
     },
@@ -119,13 +167,21 @@
       "vi": {
         "name": "Điện Bàn",
         "subtitle": "Đất tổ Mì Phú Chiêm & Đồng Phước Kiều",
-        "dishes": ["Mì Quảng Phú Chiêm", "Bánh tráng cuốn", "Bê thui Cầu Mống"],
+        "dishes": [
+          "Mì Quảng Phú Chiêm",
+          "Bánh tráng cuốn",
+          "Bê thui Cầu Mống"
+        ],
         "story": "Vùng đất trù phú ven sông Thu Bồn, cái nôi của sợi mì Quảng Phú Chiêm trứ danh, bê thui Cầu Mống và làng đúc đồng Phước Kiều."
       },
       "en": {
         "name": "Dien Ban",
         "subtitle": "Cradle of Phu Chiem Mi Quang & Phuoc Kieu Bronze",
-        "dishes": ["Phu Chiem Mi Quang", "Cau Mong Smoked Veal", "Rice Paper Rolls"],
+        "dishes": [
+          "Phu Chiem Mi Quang",
+          "Cau Mong Smoked Veal",
+          "Rice Paper Rolls"
+        ],
         "story": "Fertile Thu Bon alluvial plains famed as the birthplace of Phu Chiem Mi Quang noodles, smoked veal, and Phuoc Kieu bronze casting."
       }
     },
@@ -137,13 +193,21 @@
       "vi": {
         "name": "Duy Xuyên",
         "subtitle": "Thánh địa Mỹ Sơn & Lụa Mã Châu",
-        "dishes": ["Bánh đúc Xuyên Mỹ", "Mì Quảng gà ta", "Bánh tráng nướng"],
+        "dishes": [
+          "Bánh đúc Xuyên Mỹ",
+          "Mì Quảng gà ta",
+          "Bánh tráng nướng"
+        ],
         "story": "Nơi lưu giữ quần thể tháp Chăm Mỹ Sơn linh thiêng cùng làng nghề ươm tơ dệt lụa Mã Châu bên dòng Thu Bồn cổ kính."
       },
       "en": {
         "name": "Duy Xuyen",
         "subtitle": "My Son Sanctuary & Ma Chau Silk",
-        "dishes": ["Xuyen My Rice Cake", "Free-range Chicken Mi Quang", "Charcoal Grilled Rice Paper"],
+        "dishes": [
+          "Xuyen My Rice Cake",
+          "Free-range Chicken Mi Quang",
+          "Charcoal Grilled Rice Paper"
+        ],
         "story": "Home to the sacred My Son Champa temple sanctuary and the centuries-old Ma Chau silk weaving village."
       }
     },
@@ -155,13 +219,23 @@
       "vi": {
         "name": "Nam Giang",
         "subtitle": "Đại ngàn Trường Sơn & Văn hóa Cơ Tu",
-        "dishes": ["Cơm lam ống nứa", "Thịt gác bếp", "Rượu cần tà vạt", "Ớt xiêm rừng"],
+        "dishes": [
+          "Cơm lam ống nứa",
+          "Thịt gác bếp",
+          "Rượu cần tà vạt",
+          "Ớt xiêm rừng"
+        ],
         "story": "Vùng cao phía tây Quảng Nam nơi đồng bào Cơ Tu gìn giữ nghệ thuật dệt thổ cẩm, nhà Gươl truyền thống và kho gia vị núi rừng."
       },
       "en": {
         "name": "Nam Giang",
         "subtitle": "Truong Son Highlands & Co Tu Heritage",
-        "dishes": ["Bamboo-tube Rice (Com Lam)", "Smoked Mountain Pork", "Ta Vat Palm Wine", "Wild Forest Chili"],
+        "dishes": [
+          "Bamboo-tube Rice (Com Lam)",
+          "Smoked Mountain Pork",
+          "Ta Vat Palm Wine",
+          "Wild Forest Chili"
+        ],
         "story": "Western Quang Nam highlands where the Co Tu people preserve handwoven brocade, Guol communal houses, and wild forest spices."
       }
     }
@@ -171,44 +245,52 @@
       {
         "era": "Thế kỷ II – XV",
         "title": "Dấu ấn Sa Huỳnh & Vương quốc Chăm Pa",
-        "desc": "Kỹ nghệ gốm đất nung, gia vị biển, mắm ủ chượp và dấu ấn kiến trúc đền tháp Mỹ Sơn đặt nền móng cho văn hóa duyên hải miền Trung."
+        "desc": "Kỹ nghệ gốm đất nung, gia vị biển, mắm ủ chượp và dấu ấn kiến trúc đền tháp Mỹ Sơn đặt nền móng cho văn hóa duyên hải miền Trung.",
+        "image": "/images/artisan-namo.jpg"
       },
       {
         "era": "Thế kỷ XV – XVI",
         "title": "Hành trình Mở cõi & Hồn Việt trên đất Quảng",
-        "desc": "Lưu dân Đại Việt mang theo kỹ nghệ làm mì, tráng bánh, cấy lúa nước hòa cùng thổ nhưỡng xứ Quảng, hình thành giọng nói và vị giác thẳng thắn, mặn mòi."
+        "desc": "Lưu dân Đại Việt mang theo kỹ nghệ làm mì, tráng bánh, cấy lúa nước hòa cùng thổ nhưỡng xứ Quảng, hình thành giọng nói và vị giác thẳng thắn, mặn mòi.",
+        "image": "/images/artisan-noodle.jpg"
       },
       {
         "era": "Thế kỷ XVII – XVIII",
         "title": "Thương cảng Hội An hưng thịnh",
-        "desc": "Giao thương cùng thương nhân Nhật, Hoa, phương Tây tạo nên Cao Lầu, bánh bao bánh vạc và diện mạo phố cổ mái ngói âm dương."
+        "desc": "Giao thương cùng thương nhân Nhật, Hoa, phương Tây tạo nên Cao Lầu, bánh bao bánh vạc và diện mạo phố cổ mái ngói âm dương.",
+        "image": "/images/food/cao-lau.jpg"
       },
       {
         "era": "Đương đại",
         "title": "Di sản sống giữa nhịp phát triển Đà Nẵng – Quảng Nam",
-        "desc": "Các làng nghề Trà Quế, Nam Ô, Thanh Hà, Phước Kiều được bảo tồn và tiếp nối qua những nghệ nhân và thế hệ trẻ."
+        "desc": "Các làng nghề Trà Quế, Nam Ô, Thanh Hà, Phước Kiều được bảo tồn và tiếp nối qua những nghệ nhân và thế hệ trẻ.",
+        "image": "/images/hero-hoian.jpg"
       }
     ],
     "en": [
       {
         "era": "2nd – 15th Century",
         "title": "Sa Huynh & Champa Foundations",
-        "desc": "Terracotta crafts, coastal fermentation, and the sacred brickwork of My Son Sanctuary shaped Central Vietnam's cultural bedrock."
+        "desc": "Terracotta crafts, coastal fermentation, and the sacred brickwork of My Son Sanctuary shaped Central Vietnam's cultural bedrock.",
+        "image": "/images/artisan-namo.jpg"
       },
       {
         "era": "15th – 16th Century",
         "title": "Southward Expansion & Quang Identity",
-        "desc": "Dai Viet settlers blended rice farming and noodle craftsmanship with local soil, forging Quang Nam's honest, savory culinary voice."
+        "desc": "Dai Viet settlers blended rice farming and noodle craftsmanship with local soil, forging Quang Nam's honest, savory culinary voice.",
+        "image": "/images/artisan-noodle.jpg"
       },
       {
         "era": "17th – 18th Century",
         "title": "Golden Age of Hoi An Trading Port",
-        "desc": "Maritime trade with Japanese, Chinese, and European merchants birthed Cao Lau, White Rose dumplings, and the iconic Old Town."
+        "desc": "Maritime trade with Japanese, Chinese, and European merchants birthed Cao Lau, White Rose dumplings, and the iconic Old Town.",
+        "image": "/images/food/cao-lau.jpg"
       },
       {
         "era": "Present Day",
         "title": "Living Heritage in Da Nang – Quang Nam",
-        "desc": "Craft villages—Tra Que, Nam O, Thanh Ha, Phuoc Kieu—thrive through dedicated artisans and new-generation storytellers."
+        "desc": "Craft villages—Tra Que, Nam O, Thanh Ha, Phuoc Kieu—thrive through dedicated artisans and new-generation storytellers.",
+        "image": "/images/hero-hoian.jpg"
       }
     ]
   }

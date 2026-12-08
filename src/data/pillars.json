@@ -27,34 +27,211 @@
                 "name": "Mì Quảng (Tôm thịt · Cá lóc · Gà ta)",
                 "tag": "Linh hồn xứ Quảng",
                 "desc": "Sợi mì tráng tay dẻo mềm nhuộm nghệ vàng, chan nước nhưn sâm sấp đậm đà từ tôm đất, thịt ba chỉ, cá lóc đồng hay gà ta thả vườn, ăn kèm đậu phộng rang và bánh tráng mè.",
-                "image": "/images/hero-miquang.jpg"
+                "image": "/images/hero-miquang.jpg",
+                "kind": "dish",
+                "story": "Mì Quảng là kết tinh của nền văn minh lúa nước bên dòng sông Thu Bồn. Khác với phở hay bún nhiều nước, tô mì Quảng chỉ chan nước nhưn sâm sấp đậm đà từ tôm đất, thịt ba chỉ, cá lóc đồng hay gà ta thả vườn, tạo nên vị béo bùi khó lẫn.",
+                "ingredients": [
+                  {
+                    "name": "Sợi mì tráng tay",
+                    "role": "Bột gạo cũ ngâm qua đêm, tráng mỏng và thoa dầu phụng phi nén"
+                  },
+                  {
+                    "name": "Nước nhưn cô đặc",
+                    "role": "Nấu từ tôm đất, thịt ba rọi hoặc cá lóc, gà ta cùng củ nén thơm nồng"
+                  },
+                  {
+                    "name": "Rau sống Trà Quế",
+                    "role": "9 loại rau: búp chuối xắt mỏng, cải con, húng lủi, diếp cá..."
+                  },
+                  {
+                    "name": "Bánh tráng mè & Đậu phộng",
+                    "role": "Tạo độ giòn rụm và vị béo bùi đặc trưng"
+                  }
+                ],
+                "tips": "Bẻ miếng bánh tráng mè nướng giòn thả vào tô, thêm muỗng ớt rim xứ Quảng, vắt lát chanh và cắn kèm trái ớt xiêm xanh để cảm nhận đủ năm vị mặn – ngọt – béo – cay – thanh.",
+                "places": [
+                  {
+                    "name": "Mì Quảng Bà Mua",
+                    "address": "19 Trần Bình Trọng, Hải Châu, Đà Nẵng"
+                  },
+                  {
+                    "name": "Mì Quảng Phú Chiêm",
+                    "address": "Điện Phương, Điện Bàn, Quảng Nam"
+                  }
+                ]
               },
               {
                 "name": "Cao Lầu Hội An",
                 "tag": "Di sản phố Hội",
                 "desc": "Sợi mì vàng ươm ngâm nước tro Cù Lao Chàm và nước giếng Bá Lễ, phối cùng thịt xá xíu, da heo chiên giòn và rau sống Trà Quế.",
-                "image": "/images/food/cao-lau.jpg"
+                "image": "/images/food/cao-lau.jpg",
+                "kind": "dish",
+                "story": "Ra đời từ thời thương cảng Hội An thế kỷ XVII, Cao Lầu mang dấu ấn giao thoa văn hóa Việt – Hoa – Nhật nhưng lại mang linh hồn thuần Quảng nhờ hai nguyên liệu không thể thay thế: tro củi từ Cù Lao Chàm và nước giếng Bá Lễ.",
+                "ingredients": [
+                  {
+                    "name": "Sợi mì Cao Lầu",
+                    "role": "Gạo ngâm nước tro Cù Lao Chàm, nhào bằng nước giếng Bá Lễ cho độ dai giòn"
+                  },
+                  {
+                    "name": "Thịt xá xíu ngũ vị",
+                    "role": "Ướp ngũ vị hương, nước tương, xì dầu rim thấm đẫm"
+                  },
+                  {
+                    "name": "Da heo chiên giòn",
+                    "role": "Thái vuông chiên phồng tạo tiếng rôm rốp khi nhai"
+                  },
+                  {
+                    "name": "Rau đắng & Cải con Trà Quế",
+                    "role": "Cân bằng vị đậm đà của nước sốt xá xíu"
+                  }
+                ],
+                "tips": "Trộn đều sợi mì vàng ươm với nước sốt xá xíu ít ỏi dưới đáy tô, ăn nóng kèm da heo giòn và rau đắng đất.",
+                "places": [
+                  {
+                    "name": "Cao Lầu Bà Bé",
+                    "address": "Chợ Hội An, Trần Phú, Hội An, Quảng Nam"
+                  },
+                  {
+                    "name": "Cao Lầu Không Gian Xanh",
+                    "address": "687 Hai Bà Trưng, Hội An, Quảng Nam"
+                  }
+                ]
               },
               {
                 "name": "Bánh tráng cuốn thịt heo hai đầu da",
                 "tag": "Đặc sản Đà Nẵng",
                 "desc": "Thịt heo luộc cắt lát mỏng giữ nguyên hai đầu da dẻo béo, cuốn cùng bánh tráng Đại Lộc, mì ướt, rau rừng và chấm mắm nêm dậy mùi thơm.",
-                "image": "/images/food/bun-thit-nuong.jpg"
+                "image": "/images/food/bun-thit-nuong.jpg",
+                "kind": "dish",
+                "story": "Món ăn tôn vinh sự tinh tế trong cách chọn thịt và nghệ thuật pha mắm nêm của người Đà Nẵng. Miếng thịt ba chỉ hoặc thịt mông luộc vừa tới giữ nguyên hai đầu da dẻo béo hai bên.",
+                "ingredients": [
+                  {
+                    "name": "Thịt heo hai đầu da",
+                    "role": "Thái lát dài đều tay, giữ trọn lớp mỡ – nạc – da cân đối"
+                  },
+                  {
+                    "name": "Bánh tráng Đại Lộc",
+                    "role": "Mỏng, dẻo, không rách khi cuốn nhiều rau"
+                  },
+                  {
+                    "name": "Mắm nêm cá cơm",
+                    "role": "Pha cùng thơm băm nhuyễn, tỏi, ớt xiêm và đường cát"
+                  },
+                  {
+                    "name": "Rau rừng & Chuối chát",
+                    "role": "Xà lách, tía tô, diếp cá, dưa leo, khế chua"
+                  }
+                ],
+                "tips": "Trải bánh tráng, đặt lá mì ướt lên trên rồi xếp thịt và đủ loại rau thơm, cuộn chắc tay và chấm ngập vào chén mắm nêm dậy mùi thơm.",
+                "places": [
+                  {
+                    "name": "Bánh tráng cuốn thịt heo Trần",
+                    "address": "4 Lê Duẩn, Hải Châu, Đà Nẵng"
+                  },
+                  {
+                    "name": "Đặc sản Mậu",
+                    "address": "35 Đỗ Thúc Tịnh, Cẩm Lệ, Đà Nẵng"
+                  }
+                ]
               },
               {
                 "name": "Cơm gà Hội An",
                 "tag": "Mỹ vị phố cổ",
-                "desc": "Hạt cơm dẻo thơm nấu bằng nước luộc gà và nghệ tươi, ăn cùng gà xé phay bóp hành tây, rau răm và chén nước mắm ớt tỏi."
+                "desc": "Hạt cơm dẻo thơm nấu bằng nước luộc gà và nghệ tươi, ăn cùng gà xé phay bóp hành tây, rau răm và chén nước mắm ớt tỏi.",
+                "kind": "dish",
+                "image": "/images/food/com-tam.jpg",
+                "story": "Hạt gạo cũ dẻo thơm được vo sạch, nấu trực tiếp bằng nước luộc gà và nghệ tươi giã nhuyễn để từng hạt cơm tơi bóng, vàng ruộm óng ả.",
+                "ingredients": [
+                  {
+                    "name": "Gà ta thả vườn",
+                    "role": "Thịt chắc ngọt, xé phay bóp hành tây, muối tiêu và rau răm"
+                  },
+                  {
+                    "name": "Cơm nghệ nước dùng",
+                    "role": "Nấu từ gạo cũ dẻo thơm với mỡ gà và nghệ tươi"
+                  },
+                  {
+                    "name": "Đồ chua & Tương ớt Hội An",
+                    "role": "Đu đủ bào sợi giòn và ớt rim tỏi đặc trưng"
+                  }
+                ],
+                "tips": "Dùng kèm chén nước súp lòng gà nấu mề, vắt chút chanh và ăn cùng hành tím ngâm chua.",
+                "places": [
+                  {
+                    "name": "Cơm gà Bà Buội",
+                    "address": "22 Phan Châu Trinh, Hội An, Quảng Nam"
+                  },
+                  {
+                    "name": "Cơm gà Xí",
+                    "address": "47/2 Trần Hưng Đạo, Hội An, Quảng Nam"
+                  }
+                ]
               },
               {
                 "name": "Bún chả cá Đà Nẵng",
                 "tag": "Hương vị biển Đông",
-                "desc": "Nước dùng ngọt thanh từ xương cá, bí đỏ, su hào, thơm và măng tươi, hòa quyện chả cá thu – cá mối quết tay dai ngọt."
+                "desc": "Nước dùng ngọt thanh từ xương cá, bí đỏ, su hào, thơm và măng tươi, hòa quyện chả cá thu – cá mối quết tay dai ngọt.",
+                "kind": "dish",
+                "image": "/images/food/bun-rieu.jpg",
+                "story": "Hương vị biển Đông gói gọn trong tô bún nghi ngút khói của người Đà Nẵng. Nước dùng không hầm xương heo mà ninh từ xương cá biển cùng bí đỏ, su hào, thơm và măng tươi.",
+                "ingredients": [
+                  {
+                    "name": "Chả cá thu – cá mối",
+                    "role": "Quết tay dai ngọt, chiên vàng hoặc hấp chín"
+                  },
+                  {
+                    "name": "Nước dùng rau củ & xương cá",
+                    "role": "Ngọt thanh tự nhiên, pha chút mắm ruốc dậy hương"
+                  },
+                  {
+                    "name": "Hành tím ngâm & Ớt rim",
+                    "role": "Khử tanh và làm bừng vị cay nồng"
+                  }
+                ],
+                "tips": "Thêm nửa muỗng mắm ruốc Huế, vài lát hành tím ngâm giấm và rau sống thái nhỏ vào tô bún nóng.",
+                "places": [
+                  {
+                    "name": "Bún chả cá Bà Lữ",
+                    "address": "319 Hùng Vương, Thanh Khê, Đà Nẵng"
+                  },
+                  {
+                    "name": "Bún chả cá Ông Tạ",
+                    "address": "113A Nguyễn Chí Thanh, Hải Châu, Đà Nẵng"
+                  }
+                ]
               },
               {
                 "name": "Bánh đập – Hến xào",
                 "tag": "Món quê Cẩm Nam",
-                "desc": "Lớp bánh tráng nướng giòn kẹp bánh ướt mềm ở giữa, đập nhẹ trước khi chấm mắm cái và xúc hến sông Thu Bồn xào sả ớt."
+                "desc": "Lớp bánh tráng nướng giòn kẹp bánh ướt mềm ở giữa, đập nhẹ trước khi chấm mắm cái và xúc hến sông Thu Bồn xào sả ớt.",
+                "kind": "dish",
+                "image": "/images/hero-banhtrang.jpg",
+                "story": "Món quà chiều dân dã bên kia cầu Cẩm Nam (Hội An), kết hợp sự giòn rụm của bánh tráng nướng than hồng và độ mềm mịn của lá bánh ướt nóng hổi.",
+                "ingredients": [
+                  {
+                    "name": "Bánh tráng nướng & Bánh ướt",
+                    "role": "Ép dính bằng lớp dầu hẹ thơm"
+                  },
+                  {
+                    "name": "Hến sông Thu Bồn",
+                    "role": "Xào sả ớt, hành phi, đậu phộng và rau răm"
+                  },
+                  {
+                    "name": "Mắm cái cá cơm",
+                    "role": "Pha thơm băm, tỏi ớt đậm đà"
+                  }
+                ],
+                "tips": "Dùng tay đập nhẹ cho bánh vỡ vừa miếng, chấm mắm cái rồi xúc kèm hến xào nóng hổi.",
+                "places": [
+                  {
+                    "name": "Bánh đập Hến xào Bà Già",
+                    "address": "Thôn 1, Cẩm Nam, Hội An, Quảng Nam"
+                  },
+                  {
+                    "name": "Quán Có Ngay",
+                    "address": "Nguyễn Tri Phương, Cẩm Nam, Hội An"
+                  }
+                ]
               }
             ]
           },
@@ -64,17 +241,50 @@
               {
                 "name": "Rau sống Trà Quế",
                 "tag": "Thổ nhưỡng Cẩm Hà",
-                "desc": "Trồng trên đất pha cát và bón bằng rong sông Cổ Cò, tạo nên vị húng lủi, diếp cá, tía tô thơm nồng khó nơi nào sánh kịp."
+                "desc": "Trồng trên đất pha cát và bón bằng rong sông Cổ Cò, tạo nên vị húng lủi, diếp cá, tía tô thơm nồng khó nơi nào sánh kịp.",
+                "kind": "ingredient",
+                "image": "/images/hero-miquang.jpg",
+                "terroir": "Làng rau Trà Quế nằm trên cù lao đất cát pha ven sông Cổ Cò (Cẩm Hà, Hội An), khí hậu ôn hòa quanh năm.",
+                "process": "Nông dân không dùng phân hóa học mà vớt rong từ đầm Trà Quế và sông Cổ Cò bón lót, giúp lá rau nhỏ nhưng dậy tinh dầu thơm nồng.",
+                "pairings": [
+                  "Mì Quảng",
+                  "Cao Lầu Hội An",
+                  "Bánh tráng cuốn thịt heo",
+                  "Bánh xèo miền Trung"
+                ],
+                "mapsQuery": "Làng rau Trà Quế, Hội An, Quảng Nam"
               },
               {
                 "name": "Nước mắm Nam Ô",
                 "tag": "Di sản 400 năm",
-                "desc": "Ủ chượp từ cá cơm than đánh bắt tháng Ba âm lịch trong thùng gỗ mít, cho giọt mắm nâu cánh gián mặn mà hậu ngọt."
+                "desc": "Ủ chượp từ cá cơm than đánh bắt tháng Ba âm lịch trong thùng gỗ mít, cho giọt mắm nâu cánh gián mặn mà hậu ngọt.",
+                "kind": "ingredient",
+                "image": "/images/artisan-namo.jpg",
+                "terroir": "Làng chài Nam Ô nằm dưới chân đèo Hải Vân (Liên Chiểu, Đà Nẵng), nơi dòng nước ngọt sông Cu Đê hòa vào biển Đông.",
+                "process": "Cá cơm than đánh bắt tháng Ba âm lịch được ủ với muối hạt Sa Huỳnh theo tỷ lệ 3 cá : 1 muối trong thùng gỗ mít suốt 12–18 tháng trước khi rút nước mắm nhĩ.",
+                "pairings": [
+                  "Gỏi cá Nam Ô",
+                  "Bún mắm nêm",
+                  "Chấm thịt luộc & rau sống",
+                  "Kho cá đồng"
+                ],
+                "mapsQuery": "Làng nước mắm Nam Ô, Liên Chiểu, Đà Nẵng"
               },
               {
                 "name": "Ớt xiêm rừng & Ớt rim xứ Quảng",
                 "tag": "Gia vị đánh thức vị giác",
-                "desc": "Ớt xiêm xanh cay gắt hương núi rừng Trà My và hũ ớt rim tỏi đường sền sệt đỏ au trên mọi bàn ăn Quảng Nam."
+                "desc": "Ớt xiêm xanh cay gắt hương núi rừng Trà My và hũ ớt rim tỏi đường sền sệt đỏ au trên mọi bàn ăn Quảng Nam.",
+                "kind": "ingredient",
+                "image": "/images/hero-banhtrang.jpg",
+                "terroir": "Ớt xiêm mọc tự nhiên trên triền núi Trà My, Tiên Phước; còn ớt rim là tinh hoa bếp nhà xứ Quảng.",
+                "process": "Ớt chín đỏ được xay nhuyễn, rim nhỏ lửa cùng tỏi băm, đường vàng, dầu phụng và chút nước mắm cốt cho đến khi sánh dẻo màu đỏ nâu.",
+                "pairings": [
+                  "Mì Quảng",
+                  "Bún chả cá",
+                  "Cơm gà Hội An",
+                  "Bánh mì phố cổ"
+                ],
+                "mapsQuery": "Chợ Hội An, Quảng Nam"
               },
               {
                 "name": "Thưởng thức đa giác quan",
@@ -96,7 +306,38 @@
                 "name": "Bún bò Huế · Mì Quảng",
                 "tag": "Miền Trung",
                 "desc": "Đậm đà, cay nồng và sâu sắc, kết tinh từ nắng gió duyên hải và ký ức giao thoa văn hóa.",
-                "image": "/images/hero-miquang.jpg"
+                "image": "/images/hero-miquang.jpg",
+                "kind": "dish",
+                "story": "Mì Quảng là kết tinh của nền văn minh lúa nước bên dòng sông Thu Bồn. Khác với phở hay bún nhiều nước, tô mì Quảng chỉ chan nước nhưn sâm sấp đậm đà từ tôm đất, thịt ba chỉ, cá lóc đồng hay gà ta thả vườn, tạo nên vị béo bùi khó lẫn.",
+                "ingredients": [
+                  {
+                    "name": "Sợi mì tráng tay",
+                    "role": "Bột gạo cũ ngâm qua đêm, tráng mỏng và thoa dầu phụng phi nén"
+                  },
+                  {
+                    "name": "Nước nhưn cô đặc",
+                    "role": "Nấu từ tôm đất, thịt ba rọi hoặc cá lóc, gà ta cùng củ nén thơm nồng"
+                  },
+                  {
+                    "name": "Rau sống Trà Quế",
+                    "role": "9 loại rau: búp chuối xắt mỏng, cải con, húng lủi, diếp cá..."
+                  },
+                  {
+                    "name": "Bánh tráng mè & Đậu phộng",
+                    "role": "Tạo độ giòn rụm và vị béo bùi đặc trưng"
+                  }
+                ],
+                "tips": "Bẻ miếng bánh tráng mè nướng giòn thả vào tô, thêm muỗng ớt rim xứ Quảng, vắt lát chanh và cắn kèm trái ớt xiêm xanh để cảm nhận đủ năm vị mặn – ngọt – béo – cay – thanh.",
+                "places": [
+                  {
+                    "name": "Mì Quảng Bà Mua",
+                    "address": "19 Trần Bình Trọng, Hải Châu, Đà Nẵng"
+                  },
+                  {
+                    "name": "Mì Quảng Phú Chiêm",
+                    "address": "Điện Phương, Điện Bàn, Quảng Nam"
+                  }
+                ]
               },
               {
                 "name": "Cơm tấm · Hủ tiếu Nam Bộ",
@@ -121,34 +362,211 @@
                 "name": "Mi Quang (Shrimp & Pork · Snakehead Fish · Free-range Chicken)",
                 "tag": "Soul of Quang Land",
                 "desc": "Hand-steamed turmeric rice noodles bathed in a concentrated, shallow broth, topped with roasted peanuts, sesame rice cracker, and fresh Tra Que greens.",
-                "image": "/images/hero-miquang.jpg"
+                "image": "/images/hero-miquang.jpg",
+                "kind": "dish",
+                "story": "Mi Quang embodies the wet-rice civilization of the Thu Bon River basin. Unlike broth-heavy noodle soups, Mi Quang uses just enough rich, concentrated stock simmered from river shrimp, pork belly, snakehead fish, or free-range chicken.",
+                "ingredients": [
+                  {
+                    "name": "Hand-steamed noodles",
+                    "role": "Overnight-soaked rice batter brushed with shallot-infused peanut oil"
+                  },
+                  {
+                    "name": "Concentrated stock",
+                    "role": "Simmered with shrimp, pork, snakehead fish, or local chicken"
+                  },
+                  {
+                    "name": "Tra Que herbs",
+                    "role": "9 crisp greens including banana blossom, mustard greens, and mint"
+                  },
+                  {
+                    "name": "Sesame cracker & Peanuts",
+                    "role": "Adds crunch and nutty depth"
+                  }
+                ],
+                "tips": "Snap toasted sesame rice paper into the bowl, stir in a spoonful of braised Quang chili jam, squeeze fresh lime, and bite into a green bird's-eye chili.",
+                "places": [
+                  {
+                    "name": "Mi Quang Ba Mua",
+                    "address": "19 Tran Binh Trong, Hai Chau, Da Nang"
+                  },
+                  {
+                    "name": "Mi Quang Phu Chiem",
+                    "address": "Dien Phuong, Dien Ban, Quang Nam"
+                  }
+                ]
               },
               {
                 "name": "Cao Lau Hoi An",
                 "tag": "Ancient Port Heritage",
                 "desc": "Chewy amber noodles crafted with Cu Lao Cham wood ash and Ba Le well water, layered with char siu pork, crispy pork crackling, and local herbs.",
-                "image": "/images/food/cao-lau.jpg"
+                "image": "/images/food/cao-lau.jpg",
+                "kind": "dish",
+                "story": "Born during Hoi An's 17th-century trading port era, Cao Lau reflects Vietnamese-Chinese-Japanese fusion while remaining uniquely Quang thanks to Cu Lao Cham wood ash and Ba Le well water.",
+                "ingredients": [
+                  {
+                    "name": "Cao Lau noodles",
+                    "role": "Soaked in Cu Lao Cham ash lye and kneaded with Ba Le well water"
+                  },
+                  {
+                    "name": "Five-spice char siu pork",
+                    "role": "Braised slowly in aromatic soy and spice glaze"
+                  },
+                  {
+                    "name": "Crispy pork crackling",
+                    "role": "Fried golden squares for texture"
+                  },
+                  {
+                    "name": "Tra Que bitter greens",
+                    "role": "Balances the savory pork glaze"
+                  }
+                ],
+                "tips": "Toss the chewy amber noodles thoroughly with the savory reduction at the bottom of the bowl and enjoy hot with crackling.",
+                "places": [
+                  {
+                    "name": "Cao Lau Ba Be",
+                    "address": "Hoi An Market, Tran Phu, Hoi An"
+                  },
+                  {
+                    "name": "Khong Gian Xanh",
+                    "address": "687 Hai Ba Trung, Hoi An"
+                  }
+                ]
               },
               {
                 "name": "Sliced Pork Rolled in Rice Paper (Banh Trang Cuon Thit Heo)",
                 "tag": "Da Nang Classic",
                 "desc": "Tender boiled pork with skin on both ends, wrapped in Dai Loc rice paper with wet noodles, wild herbs, and pungent fermented anchovy sauce.",
-                "image": "/images/food/bun-thit-nuong.jpg"
+                "image": "/images/food/bun-thit-nuong.jpg",
+                "kind": "dish",
+                "story": "A Da Nang classic celebrating precision slicing and fermented anchovy sauce. Pork belly or leg is poached gently so both ends retain supple, tender skin.",
+                "ingredients": [
+                  {
+                    "name": "Two-end-skin boiled pork",
+                    "role": "Evenly sliced with balanced lean, fat, and skin"
+                  },
+                  {
+                    "name": "Dai Loc rice paper",
+                    "role": "Thin, pliable sheets that hold generous herbs"
+                  },
+                  {
+                    "name": "Fermented anchovy sauce (Mam nem)",
+                    "role": "Blended with minced pineapple, garlic, and chili"
+                  },
+                  {
+                    "name": "Wild herbs & Green banana",
+                    "role": "Perilla, fish-mint, cucumber, starfruit"
+                  }
+                ],
+                "tips": "Lay down rice paper and a soft noodle sheet, stack pork and herbs tightly, roll and dip deeply into pungent mam nem.",
+                "places": [
+                  {
+                    "name": "Tran Pork Rolls",
+                    "address": "4 Le Duan, Hai Chau, Da Nang"
+                  },
+                  {
+                    "name": "Mau Specialty",
+                    "address": "35 Do Thuc Tinh, Cam Le, Da Nang"
+                  }
+                ]
               },
               {
                 "name": "Hoi An Chicken Rice (Com Ga)",
                 "tag": "Old Town Delicacy",
-                "desc": "Fragrant turmeric-infused rice cooked in chicken broth, served with shredded free-range chicken, pickled papaya, and Vietnamese coriander."
+                "desc": "Fragrant turmeric-infused rice cooked in chicken broth, served with shredded free-range chicken, pickled papaya, and Vietnamese coriander.",
+                "kind": "dish",
+                "image": "/images/food/com-tam.jpg",
+                "story": "Aged local rice is cooked directly in rich chicken broth and fresh crushed turmeric so every grain glistens golden and fragrant.",
+                "ingredients": [
+                  {
+                    "name": "Free-range chicken",
+                    "role": "Hand-shredded and tossed with onion and Vietnamese coriander"
+                  },
+                  {
+                    "name": "Turmeric broth rice",
+                    "role": "Fluffy golden grains infused with chicken fat"
+                  },
+                  {
+                    "name": "Pickled papaya & Chili jam",
+                    "role": "Sweet-tangy crunch and garlicky heat"
+                  }
+                ],
+                "tips": "Pair with a warm bowl of giblet soup, a squeeze of lime, and pickled shallots.",
+                "places": [
+                  {
+                    "name": "Com Ga Ba Buoi",
+                    "address": "22 Phan Chau Trinh, Hoi An"
+                  },
+                  {
+                    "name": "Com Ga Xi",
+                    "address": "47/2 Tran Hung Dao, Hoi An"
+                  }
+                ]
               },
               {
                 "name": "Da Nang Fishcake Noodle Soup (Bun Cha Ca)",
                 "tag": "Coastal Flavor",
-                "desc": "Sweet-savory broth simmered from fish bones, pumpkin, cabbage, and pineapple, paired with hand-pounded mackerel fishcakes."
+                "desc": "Sweet-savory broth simmered from fish bones, pumpkin, cabbage, and pineapple, paired with hand-pounded mackerel fishcakes.",
+                "kind": "dish",
+                "image": "/images/food/bun-rieu.jpg",
+                "story": "Da Nang's coastal morning ritual: a clear, naturally sweet broth simmered from sea fish bones, pumpkin, kohlrabi, pineapple, and bamboo shoots.",
+                "ingredients": [
+                  {
+                    "name": "Hand-pounded fishcakes",
+                    "role": "Mackerel and lizardfish, steamed or fried golden"
+                  },
+                  {
+                    "name": "Fish-bone & vegetable broth",
+                    "role": "Naturally sweet with a hint of fermented shrimp paste"
+                  },
+                  {
+                    "name": "Pickled shallots & Chili jam",
+                    "role": "Brightens the coastal aroma"
+                  }
+                ],
+                "tips": "Stir in a touch of shrimp paste, pickled shallots, and shredded fresh herbs while piping hot.",
+                "places": [
+                  {
+                    "name": "Bun Cha Ca Ba Lu",
+                    "address": "319 Hung Vuong, Thanh Khe, Da Nang"
+                  },
+                  {
+                    "name": "Bun Cha Ca Ong Ta",
+                    "address": "113A Nguyen Chi Thanh, Da Nang"
+                  }
+                ]
               },
               {
                 "name": "Smashed Rice Cracker & Stir-fried River Clams (Banh Dap – Hen Xao)",
                 "tag": "Cam Nam Countryside",
-                "desc": "Crispy grilled rice paper sandwiching soft steamed rice sheets, cracked by hand and dipped in fermented fish paste alongside spiced Thu Bon clams."
+                "desc": "Crispy grilled rice paper sandwiching soft steamed rice sheets, cracked by hand and dipped in fermented fish paste alongside spiced Thu Bon clams.",
+                "kind": "dish",
+                "image": "/images/hero-banhtrang.jpg",
+                "story": "A beloved afternoon snack on Cam Nam islet (Hoi An), uniting charcoal-toasted crispy rice paper with warm steamed rice sheets.",
+                "ingredients": [
+                  {
+                    "name": "Grilled & Steamed rice paper",
+                    "role": "Layered with fragrant scallion oil"
+                  },
+                  {
+                    "name": "Thu Bon river clams",
+                    "role": "Stir-fried with lemongrass, chili, peanuts, and coriander"
+                  },
+                  {
+                    "name": "Fermented anchovy paste",
+                    "role": "Savory dip with pineapple and garlic"
+                  }
+                ],
+                "tips": "Gently press the center with your palm to crack the outer shell, dip in anchovy sauce, and scoop up spiced clams.",
+                "places": [
+                  {
+                    "name": "Banh Dap Ba Gia",
+                    "address": "Village 1, Cam Nam, Hoi An"
+                  },
+                  {
+                    "name": "Co Ngay Eatery",
+                    "address": "Nguyen Tri Phuong, Cam Nam, Hoi An"
+                  }
+                ]
               }
             ]
           },
@@ -158,17 +576,50 @@
               {
                 "name": "Tra Que Herb Village",
                 "tag": "Cam Ha Terroir",
-                "desc": "Nurtured in sandy loam fertilized with Co Co river seaweed, yielding intensely aromatic mint, perilla, and fish-mint."
+                "desc": "Nurtured in sandy loam fertilized with Co Co river seaweed, yielding intensely aromatic mint, perilla, and fish-mint.",
+                "kind": "ingredient",
+                "image": "/images/hero-miquang.jpg",
+                "terroir": "Nestled on sandy loam bordered by the Co Co River in Cam Ha, Hoi An, enjoying mild coastal breezes.",
+                "process": "Farmers fertilize beds exclusively with nutrient-rich river seaweed rather than chemicals, yielding compact leaves bursting with essential oils.",
+                "pairings": [
+                  "Mi Quang",
+                  "Cao Lau",
+                  "Pork Rice Paper Rolls",
+                  "Crispy Banh Xeo"
+                ],
+                "mapsQuery": "Tra Que Vegetable Village, Hoi An, Quang Nam"
               },
               {
                 "name": "Nam O Fish Sauce",
                 "tag": "400-Year Craft",
-                "desc": "Black anchovies caught in the third lunar month and aged in jackfruit-wood vats for amber clarity and lingering umami."
+                "desc": "Black anchovies caught in the third lunar month and aged in jackfruit-wood vats for amber clarity and lingering umami.",
+                "kind": "ingredient",
+                "image": "/images/artisan-namo.jpg",
+                "terroir": "Located at the foot of Hai Van Pass in Lien Chieu, Da Nang, where the Cu De River meets the East Sea.",
+                "process": "Black anchovies caught in the third lunar month are layered with Sa Huynh sea salt (3:1) inside jackfruit-wood vats for 12–18 months before first-press extraction.",
+                "pairings": [
+                  "Nam O Herring Salad",
+                  "Dipping boiled pork",
+                  "Braised river fish",
+                  "Vermicelli bowls"
+                ],
+                "mapsQuery": "Nam O Fish Sauce Village, Da Nang"
               },
               {
                 "name": "Wild Forest Chili & Braised Quang Chili Jam",
                 "tag": "Awakening the Palate",
-                "desc": "Fiery green bird's-eye chilies from Tra My mountains and glossy garlic-caramelized chili paste on every Quang table."
+                "desc": "Fiery green bird's-eye chilies from Tra My mountains and glossy garlic-caramelized chili paste on every Quang table.",
+                "kind": "ingredient",
+                "image": "/images/hero-banhtrang.jpg",
+                "terroir": "Wild bird's-eye chilies thrive in Tra My and Tien Phuoc highlands, paired with traditional Quang caramelized chili jam.",
+                "process": "Ripe red chilies are ground and slow-simmered with minced garlic, raw cane sugar, peanut oil, and fish sauce into a glossy crimson paste.",
+                "pairings": [
+                  "Mi Quang",
+                  "Fishcake Noodle Soup",
+                  "Hoi An Chicken Rice",
+                  "Banh Mi"
+                ],
+                "mapsQuery": "Hoi An Central Market, Quang Nam"
               },
               {
                 "name": "Multisensory Dining",
@@ -190,7 +641,38 @@
                 "name": "Central Bun Bo Hue · Mi Quang",
                 "tag": "Central",
                 "desc": "Bold, spiced, and deeply savory—forged by coastal winds and historic cultural crossroads.",
-                "image": "/images/hero-miquang.jpg"
+                "image": "/images/hero-miquang.jpg",
+                "kind": "dish",
+                "story": "Mi Quang embodies the wet-rice civilization of the Thu Bon River basin. Unlike broth-heavy noodle soups, Mi Quang uses just enough rich, concentrated stock simmered from river shrimp, pork belly, snakehead fish, or free-range chicken.",
+                "ingredients": [
+                  {
+                    "name": "Hand-steamed noodles",
+                    "role": "Overnight-soaked rice batter brushed with shallot-infused peanut oil"
+                  },
+                  {
+                    "name": "Concentrated stock",
+                    "role": "Simmered with shrimp, pork, snakehead fish, or local chicken"
+                  },
+                  {
+                    "name": "Tra Que herbs",
+                    "role": "9 crisp greens including banana blossom, mustard greens, and mint"
+                  },
+                  {
+                    "name": "Sesame cracker & Peanuts",
+                    "role": "Adds crunch and nutty depth"
+                  }
+                ],
+                "tips": "Snap toasted sesame rice paper into the bowl, stir in a spoonful of braised Quang chili jam, squeeze fresh lime, and bite into a green bird's-eye chili.",
+                "places": [
+                  {
+                    "name": "Mi Quang Ba Mua",
+                    "address": "19 Tran Binh Trong, Hai Chau, Da Nang"
+                  },
+                  {
+                    "name": "Mi Quang Phu Chiem",
+                    "address": "Dien Phuong, Dien Ban, Quang Nam"
+                  }
+                ]
               },
               {
                 "name": "Southern Com Tam · Hu Tieu",

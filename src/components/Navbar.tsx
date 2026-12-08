@@ -14,22 +14,38 @@ interface NavbarProps {
 export default function Navbar({ locale, onToggleLocale }: NavbarProps) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [activeId, setActiveId] = useState<string>("");
 
   const brand = siteData.brand[locale];
   const navItems = siteData.nav[locale];
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 40);
+    const onScroll = () => {
+      setScrolled(window.scrollY > 40);
+
+      // Scroll Spy
+      const scrollPos = window.scrollY + 140;
+      let current = "";
+      for (const item of navItems) {
+        const el = document.getElementById(item.id);
+        if (el && el.offsetTop <= scrollPos) {
+          current = item.id;
+        }
+      }
+      setActiveId(current);
+    };
+
+    onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+  }, [navItems]);
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
         scrolled
           ? "bg-ivory/95 backdrop-blur-md border-b border-terracotta/15 shadow-sm"
-          : "bg-gradient-to-b from-ink/60 to-transparent"
+          : "bg-gradient-to-b from-ink/65 to-transparent"
       }`}
     >
       <nav
@@ -56,19 +72,36 @@ export default function Navbar({ locale, onToggleLocale }: NavbarProps) {
           </span>
         </a>
 
-        {/* Desktop Links */}
+        {/* Desktop Links with Scroll Spy */}
         <div className="hidden md:flex items-center gap-7">
-          {navItems.map((item) => (
-            <a
-              key={item.id}
-              href={`#${item.id}`}
-              className={`text-sm font-medium tracking-wide transition-colors hover:text-hoian-gold ${
-                scrolled ? "text-ink hover:text-terracotta" : "text-ivory/95"
-              }`}
-            >
-              {item.label}
-            </a>
-          ))}
+          {navItems.map((item) => {
+            const isActive = activeId === item.id;
+            return (
+              <a
+                key={item.id}
+                href={`#${item.id}`}
+                className={`relative py-1 text-sm font-medium tracking-wide transition-colors ${
+                  scrolled
+                    ? isActive
+                      ? "text-terracotta font-semibold"
+                      : "text-ink hover:text-terracotta"
+                    : isActive
+                    ? "text-hoian-gold font-semibold"
+                    : "text-ivory/90 hover:text-hoian-gold"
+                }`}
+              >
+                {item.label}
+                {isActive && (
+                  <span
+                    aria-hidden="true"
+                    className={`absolute left-0 right-0 -bottom-0.5 h-0.5 rounded-full ${
+                      scrolled ? "bg-terracotta" : "bg-hoian-gold"
+                    }`}
+                  />
+                )}
+              </a>
+            );
+          })}
 
           <button
             type="button"
@@ -120,16 +153,21 @@ export default function Navbar({ locale, onToggleLocale }: NavbarProps) {
       {/* Mobile Menu */}
       {mobileOpen && (
         <div className="md:hidden bg-ivory border-b border-terracotta/20 px-6 py-4 space-y-3 shadow-lg">
-          {navItems.map((item) => (
-            <a
-              key={item.id}
-              href={`#${item.id}`}
-              onClick={() => setMobileOpen(false)}
-              className="block py-2 text-base font-medium text-ink hover:text-terracotta border-b border-coconut last:border-none"
-            >
-              {item.label}
-            </a>
-          ))}
+          {navItems.map((item) => {
+            const isActive = activeId === item.id;
+            return (
+              <a
+                key={item.id}
+                href={`#${item.id}`}
+                onClick={() => setMobileOpen(false)}
+                className={`block py-2 text-base font-medium border-b border-coconut last:border-none ${
+                  isActive ? "text-terracotta font-semibold" : "text-ink"
+                }`}
+              >
+                {item.label}
+              </a>
+            );
+          })}
         </div>
       )}
     </header>

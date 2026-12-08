@@ -85,37 +85,55 @@
           "type": "Bảo tàng",
           "name": "Bảo tàng Điêu khắc Chăm",
           "location": "Số 02 đường 2/9, Hải Châu, Đà Nẵng",
-          "hours": "07:00 – 17:00 hàng ngày"
+          "hours": "07:00 – 17:00 hàng ngày",
+          "image": "/images/hero-hoian.jpg",
+          "story": "Lưu giữ bộ sưu tập điêu khắc đá sa thạch Chăm Pa lớn nhất thế giới từ thế kỷ VII đến XV, phản ánh cội nguồn văn hóa miền Trung.",
+          "mapsQuery": "Bảo tàng Điêu khắc Chăm, Số 02 đường 2/9, Hải Châu, Đà Nẵng"
         },
         {
           "type": "Bảo tàng",
           "name": "Bảo tàng Đà Nẵng",
           "location": "Số 42 Bạch Đằng, Hải Châu, Đà Nẵng",
-          "hours": "08:00 – 17:00 (Thứ 2 – Chủ nhật)"
+          "hours": "08:00 – 17:00 (Thứ 2 – Chủ nhật)",
+          "image": "/images/artisan-namo.jpg",
+          "story": "Không gian trưng bày lịch sử hình thành Đà Nẵng từ cảng thị cổ, nghề biển truyền thống đến đô thị hiện đại bên sông Hàn.",
+          "mapsQuery": "Bảo tàng Đà Nẵng, Số 42 Bạch Đằng, Hải Châu, Đà Nẵng"
         },
         {
           "type": "Làng nghề",
           "name": "Làng rau Trà Quế",
           "location": "Cẩm Hà, Hội An, Quảng Nam",
-          "hours": "Đón khách tham quan & trải nghiệm làm nông"
+          "hours": "Đón khách tham quan & trải nghiệm làm nông",
+          "image": "/images/hero-miquang.jpg",
+          "story": "Làng rau hữu cơ hơn 300 năm tuổi sử dụng rong sông Cổ Cò, nơi du khách có thể tự tay tưới rau và học nấu ăn bản địa.",
+          "mapsQuery": "Làng rau Trà Quế, Cẩm Hà, Hội An, Quảng Nam"
         },
         {
           "type": "Làng nghề",
           "name": "Làng gốm Thanh Hà",
           "location": "Phạm Phán, Thanh Hà, Hội An",
-          "hours": "08:00 – 17:30 hàng ngày"
+          "hours": "08:00 – 17:30 hàng ngày",
+          "image": "/images/hero-banhtrang.jpg",
+          "story": "Làng gốm thủ công hơn 500 năm tuổi bên sông Thu Bồn, nổi tiếng với kỹ thuật chuốt bàn xoay bằng chân và nung củi không men.",
+          "mapsQuery": "Làng gốm Thanh Hà, Phạm Phán, Thanh Hà, Hội An"
         },
         {
           "type": "Làng nghề",
           "name": "Làng đúc đồng Phước Kiều",
           "location": "Điện Phương, Điện Bàn, Quảng Nam",
-          "hours": "07:30 – 17:00 hàng ngày"
+          "hours": "07:30 – 17:00 hàng ngày",
+          "image": "/images/artisan-noodle.jpg",
+          "story": "Cái nôi đúc chiêng, chuông, trống đồng nổi tiếng khắp miền Trung suốt 4 thế kỷ, âm sắc vang vọng núi rừng.",
+          "mapsQuery": "Làng đúc đồng Phước Kiều, Điện Phương, Điện Bàn, Quảng Nam"
         },
         {
           "type": "Làng nghề",
           "name": "Làng nước mắm Nam Ô & Đá Non Nước",
           "location": "Liên Chiểu & Ngũ Hành Sơn, Đà Nẵng",
-          "hours": "Mở cửa đón khách quanh năm"
+          "hours": "Mở cửa đón khách quanh năm",
+          "image": "/images/artisan-namo.jpg",
+          "story": "Hai làng nghề biểu tượng của Đà Nẵng: nước mắm cá cơm ủ thùng gỗ mít Nam Ô và điêu khắc đá cẩm thạch Ngũ Hành Sơn.",
+          "mapsQuery": "Làng nước mắm Nam Ô & Đá Non Nước, Liên Chiểu & Ngũ Hành Sơn, Đà Nẵng"
         }
       ]
     },
@@ -126,37 +144,55 @@
           "type": "Museum",
           "name": "Museum of Cham Sculpture",
           "location": "02 2/9 Street, Hai Chau, Da Nang",
-          "hours": "07:00 – 17:00 Daily"
+          "hours": "07:00 – 17:00 Daily",
+          "image": "/images/hero-hoian.jpg",
+          "story": "Houses the world's largest collection of Champa sandstone sculptures from the 7th to 15th centuries.",
+          "mapsQuery": "Museum of Cham Sculpture, 02 2/9 Street, Hai Chau, Da Nang"
         },
         {
           "type": "Museum",
           "name": "Da Nang Museum",
           "location": "42 Bach Dang Street, Hai Chau, Da Nang",
-          "hours": "08:00 – 17:00 Daily"
+          "hours": "08:00 – 17:00 Daily",
+          "image": "/images/artisan-namo.jpg",
+          "story": "Chronicles Da Nang's maritime roots, fishing heritage, and transformation along the Han River.",
+          "mapsQuery": "Da Nang Museum, 42 Bach Dang Street, Hai Chau, Da Nang"
         },
         {
           "type": "Craft Village",
           "name": "Tra Que Herb Village",
           "location": "Cam Ha, Hoi An, Quang Nam",
-          "hours": "Open for farm walks & cooking classes"
+          "hours": "Open for farm walks & cooking classes",
+          "image": "/images/hero-miquang.jpg",
+          "story": "A 300-year-old organic herb village fertilized by river seaweed, welcoming visitors for hands-on farming and cooking.",
+          "mapsQuery": "Tra Que Herb Village, Cam Ha, Hoi An, Quang Nam"
         },
         {
           "type": "Craft Village",
           "name": "Thanh Ha Pottery Village",
           "location": "Pham Phan, Thanh Ha, Hoi An",
-          "hours": "08:00 – 17:30 Daily"
+          "hours": "08:00 – 17:30 Daily",
+          "image": "/images/hero-banhtrang.jpg",
+          "story": "A 500-year-old riverside pottery village famous for foot-powered potter's wheels and unglazed terracotta.",
+          "mapsQuery": "Thanh Ha Pottery Village, Pham Phan, Thanh Ha, Hoi An"
         },
         {
           "type": "Craft Village",
           "name": "Phuoc Kieu Bronze Casting Village",
           "location": "Dien Phuong, Dien Ban, Quang Nam",
-          "hours": "07:30 – 17:00 Daily"
+          "hours": "07:30 – 17:00 Daily",
+          "image": "/images/artisan-noodle.jpg",
+          "story": "Renowned for 400 years of casting resonant bronze gongs, temple bells, and ceremonial instruments.",
+          "mapsQuery": "Phuoc Kieu Bronze Casting Village, Dien Phuong, Dien Ban, Quang Nam"
         },
         {
           "type": "Craft Village",
           "name": "Nam O Fish Sauce & Non Nuoc Stone Villages",
           "location": "Lien Chieu & Ngu Hanh Son, Da Nang",
-          "hours": "Open year-round"
+          "hours": "Open year-round",
+          "image": "/images/artisan-namo.jpg",
+          "story": "Da Nang's twin heritage crafts: 12-month barrel-aged Nam O anchovy sauce and Marble Mountains stone carving.",
+          "mapsQuery": "Nam O Fish Sauce & Non Nuoc Stone Villages, Lien Chieu & Ngu Hanh Son, Da Nang"
         }
       ]
     }

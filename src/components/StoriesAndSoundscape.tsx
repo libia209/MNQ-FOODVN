@@ -2,11 +2,21 @@
 
 import { useState, useRef, useEffect } from "react";
 import { motion } from "framer-motion";
-import { Play, Square, Volume2, MapPin } from "lucide-react";
+import { Play, Square, Volume2, MapPin, ArrowRight } from "lucide-react";
 import storiesData from "@/data/stories.json";
+import InteractiveKeyword from "./InteractiveKeyword";
 import type { Locale } from "./Navbar";
+import type { DetailDrawerData } from "./DetailDrawer";
 
-export default function StoriesAndSoundscape({ locale }: { locale: Locale }) {
+interface StoriesAndSoundscapeProps {
+  locale: Locale;
+  onSelectDetail: (data: DetailDrawerData) => void;
+}
+
+export default function StoriesAndSoundscape({
+  locale,
+  onSelectDetail,
+}: StoriesAndSoundscapeProps) {
   const section = storiesData.section[locale];
   const [playingId, setPlayingId] = useState<string | null>(null);
   const audioCtxRef = useRef<AudioContext | null>(null);
@@ -45,7 +55,6 @@ export default function StoriesAndSoundscape({ locale }: { locale: Locale }) {
     setPlayingId(sound.id);
 
     if (sound.type === "melody") {
-      // Warm pentatonic night call chime
       const notes = [293.66, 329.63, 392.0, 440.0, 329.63];
       notes.forEach((freq, idx) => {
         const osc = ctx.createOscillator();
@@ -61,7 +70,6 @@ export default function StoriesAndSoundscape({ locale }: { locale: Locale }) {
         osc.stop(start + 0.45);
       });
     } else if (sound.type === "clapper") {
-      // Bai Choi wooden clapper rhythm
       const triggerClap = () => {
         const osc = ctx.createOscillator();
         const gain = ctx.createGain();
@@ -77,7 +85,6 @@ export default function StoriesAndSoundscape({ locale }: { locale: Locale }) {
       triggerClap();
       intervalRef.current = setInterval(triggerClap, 380);
     } else if (sound.type === "waves") {
-      // Gentle filtered noise simulating My Khe surf
       const bufferSize = ctx.sampleRate * 4;
       const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
       const data = buffer.getChannelData(0);
@@ -100,7 +107,6 @@ export default function StoriesAndSoundscape({ locale }: { locale: Locale }) {
       noise.connect(filter).connect(gain).connect(ctx.destination);
       noise.start();
     } else {
-      // Crisp rice paper snap
       const bufferSize = ctx.sampleRate * 0.25;
       const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
       const data = buffer.getChannelData(0);
@@ -126,7 +132,7 @@ export default function StoriesAndSoundscape({ locale }: { locale: Locale }) {
   return (
     <section
       id="stories"
-      className="py-20 md:py-28 bg-coconut/60 border-b border-terracotta/15"
+      className="py-16 md:py-24 bg-coconut/60 border-b border-terracotta/15"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mb-12">
@@ -137,14 +143,48 @@ export default function StoriesAndSoundscape({ locale }: { locale: Locale }) {
             {section.heading}
           </h2>
           <p className="text-ink-muted text-base sm:text-lg leading-relaxed">
-            {section.description}
+            {section.description}{" "}
+            {locale === "vi" ? (
+              <>
+                Từ bếp lò tráng mì đến chòi tre hát{" "}
+                <InteractiveKeyword
+                  term="Bài Chòi"
+                  category="Di sản UNESCO"
+                  explanation="Nghệ thuật diễn xướng dân gian độc đáo vùng Trung Bộ được UNESCO công nhận Di sản văn hóa phi vật thể đại diện của nhân loại năm 2017."
+                />
+                , mọi ký ức đều sống động.
+              </>
+            ) : (
+              <>
+                From hand-steamed noodle kilns to{" "}
+                <InteractiveKeyword
+                  term="Bai Choi"
+                  category="UNESCO Heritage"
+                  explanation="A traditional Central Vietnamese folk art combining poetry, music, theatre, and bamboo-tower card games, inscribed by UNESCO in 2017."
+                />{" "}
+                bamboo pavilions, living memory endures.
+              </>
+            )}
           </p>
         </div>
 
-        {/* Artisan Spotlights */}
+        {/* Artisan Spotlights (Progressive Disclosure Layer 1) */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-14">
           {storiesData.artisans.map((artisan, idx) => {
             const content = artisan[locale];
+            const openArtisanDrawer = () =>
+              onSelectDetail({
+                kind: "artisan",
+                title: content.name,
+                tag: content.location,
+                image: artisan.image,
+                quote: content.quote,
+                story: content.story,
+                location: content.location,
+                hours: content.hours,
+                mapsQuery: content.mapsQuery,
+              });
+
             return (
               <motion.article
                 key={artisan.id}
@@ -152,31 +192,43 @@ export default function StoriesAndSoundscape({ locale }: { locale: Locale }) {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-60px" }}
                 transition={{ duration: 0.5, delay: idx * 0.1 }}
-                className="bg-ivory border border-terracotta/15 rounded-sm overflow-hidden flex flex-col"
+                onClick={openArtisanDrawer}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    openArtisanDrawer();
+                  }
+                }}
+                tabIndex={0}
+                role="button"
+                className="cursor-pointer group bg-ivory border border-terracotta/15 rounded-sm overflow-hidden flex flex-col hover:border-terracotta/55 hover:-translate-y-1 hover:shadow-md transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-terracotta"
               >
-                <div className="h-56 overflow-hidden bg-indigo">
+                <div className="h-56 overflow-hidden bg-ink">
                   <img
                     src={artisan.image}
                     alt={content.name}
-                    className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
+                    loading="lazy"
+                    className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                   />
                 </div>
-                <div className="p-6 flex-1 flex flex-col justify-between">
+                <div className="p-6 flex-1 flex flex-col justify-between gap-4">
                   <div>
                     <span className="inline-flex items-center gap-1 text-xs uppercase tracking-[0.16em] text-terracotta font-semibold mb-2">
                       <MapPin className="w-3 h-3" aria-hidden="true" />
                       {content.location}
                     </span>
-                    <h3 className="font-serif font-bold text-xl text-ink mb-3">
+                    <h3 className="font-serif font-bold text-xl text-ink mb-2">
                       {content.name}
                     </h3>
-                    <blockquote className="font-editorial italic text-sm text-ceramic border-l-2 border-hoian-gold pl-3 mb-3">
-                      {content.quote}
-                    </blockquote>
-                    <p className="text-sm text-ink-muted leading-relaxed">
+                    <p className="text-sm text-ink-muted leading-relaxed line-clamp-2">
                       {content.story}
                     </p>
                   </div>
+
+                  <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-terracotta group-hover:translate-x-1 transition-transform">
+                    <span>{locale === "vi" ? "Xem chi tiết" : "View details"}</span>
+                    <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                  </span>
                 </div>
               </motion.article>
             );
@@ -184,7 +236,7 @@ export default function StoriesAndSoundscape({ locale }: { locale: Locale }) {
         </div>
 
         {/* Audio / Visual Soundscape */}
-        <div className="bg-indigo text-ivory p-6 sm:p-8 rounded-sm border border-hoian-gold/25">
+        <div className="bg-ink text-ivory p-6 sm:p-8 rounded-sm border border-hoian-gold/25">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
             <div>
               <p className="text-xs uppercase tracking-[0.2em] text-hoian-gold font-semibold mb-1">
@@ -211,7 +263,7 @@ export default function StoriesAndSoundscape({ locale }: { locale: Locale }) {
                   type="button"
                   onClick={() => playSoundscape(sound)}
                   aria-pressed={isPlaying}
-                  className={`text-left p-4 rounded-sm border transition-all flex flex-col justify-between ${
+                  className={`text-left p-4 rounded-sm border transition-all flex flex-col justify-between cursor-pointer ${
                     isPlaying
                       ? "bg-terracotta border-hoian-gold text-ivory"
                       : "bg-ivory/5 border-ivory/20 hover:bg-ivory/10 text-ivory"
@@ -233,7 +285,7 @@ export default function StoriesAndSoundscape({ locale }: { locale: Locale }) {
                     <h4 className="font-serif font-bold text-base mb-1">
                       {content.title}
                     </h4>
-                    <p className="text-xs text-ivory/80 leading-relaxed">
+                    <p className="text-xs text-ivory/80 leading-relaxed line-clamp-2">
                       {content.desc}
                     </p>
                   </div>

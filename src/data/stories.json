@@ -19,13 +19,17 @@
         "name": "Bà Hai – Nghệ nhân tráng mì Quảng",
         "location": "Phú Chiêm, Điện Bàn",
         "quote": "“Lửa trấu phải đều, bột gạo ngâm đủ canh giờ thì lá mì mới dẻo, thoa lớp dầu phụng phi nén lên mới thơm nức cả xóm.”",
-        "story": "Hơn bốn mươi năm thức dậy từ 3 giờ sáng bên bếp lò đất nung, bà Hai vẫn giữ thói quen xay bột bằng cối đá và tráng từng lá mì mỏng trên khuôn vải căng hơi nước."
+        "story": "Hơn bốn mươi năm thức dậy từ 3 giờ sáng bên bếp lò đất nung, bà Hai vẫn giữ thói quen xay bột bằng cối đá và tráng từng lá mì mỏng trên khuôn vải căng hơi nước.",
+        "hours": "04:00 – 09:00 hàng ngày (khu vực lò mì truyền thống)",
+        "mapsQuery": "Phú Chiêm, Điện Bàn, Quảng Nam"
       },
       "en": {
         "name": "Grandmother Hai – Hand-Steamed Mi Quang Artisan",
         "location": "Phu Chiem, Dien Ban",
         "quote": "“The rice-husk fire must stay steady and the batter rested overnight—only then does the noodle sheet turn supple when brushed with shallot-infused peanut oil.”",
-        "story": "Waking at 3 a.m. for over forty years beside her clay stove, Grandmother Hai still stone-grinds local rice and ladles each noodle sheet by hand over billowing steam."
+        "story": "Waking at 3 a.m. for over forty years beside her clay stove, Grandmother Hai still stone-grinds local rice and ladles each noodle sheet by hand over billowing steam.",
+        "hours": "04:00 – 09:00 Daily (Traditional noodle kilns)",
+        "mapsQuery": "Phu Chiem, Dien Ban, Quang Nam"
       }
     },
     {
@@ -35,13 +39,17 @@
         "name": "Ông Năm – Ngư dân làng mắm Nam Ô",
         "location": "Liên Chiểu, Đà Nẵng",
         "quote": "“Mắm ngon là mắm đợi đủ mười hai mùa trăng trong thùng gỗ mít, không vội vàng, cũng như tính người miền Trung vậy.”",
-        "story": "Gắn bó cả đời với con thuyền thúng và những hàng chum sành ủ chượp cá cơm than, ông Năm coi từng giọt nước mắm cốt là tinh túy của biển cả gửi lại đất liền."
+        "story": "Gắn bó cả đời với con thuyền thúng và những hàng chum sành ủ chượp cá cơm than, ông Năm coi từng giọt nước mắm cốt là tinh túy của biển cả gửi lại đất liền.",
+        "hours": "06:30 – 17:00 hàng ngày",
+        "mapsQuery": "Làng nghề nước mắm Nam Ô, Đà Nẵng"
       },
       "en": {
         "name": "Uncle Nam – Nam O Fish Sauce Craftsman",
         "location": "Lien Chieu, Da Nang",
         "quote": "“True fish sauce waits patiently through twelve full moons inside jackfruit-wood vats—unhurried, just like the people of the Central coast.”",
-        "story": "Having spent his life between bamboo coracles and rows of clay fermentation jars, Uncle Nam regards every drop of first-press sauce as the sea's gift to the shore."
+        "story": "Having spent his life between bamboo coracles and rows of clay fermentation jars, Uncle Nam regards every drop of first-press sauce as the sea's gift to the shore.",
+        "hours": "06:30 – 17:00 Daily",
+        "mapsQuery": "Nam O Fish Sauce Village, Da Nang"
       }
     },
     {
@@ -51,13 +59,17 @@
         "name": "Nghệ nhân Bài Chòi Sông Hoài",
         "location": "Phố cổ Hội An",
         "quote": "“Tiếng phách tre cất lên là lòng người xích lại gần nhau, chuyện làm ăn, chuyện tình quê đều hóa thành câu hát.”",
-        "story": "Mỗi đêm rằm bên bờ sông Hoài, tiếng hô thai Bài Chòi vang lên rộn rã, nối dài mạch sống của di sản phi vật thể đại diện nhân loại giữa lòng phố cổ."
+        "story": "Mỗi đêm rằm bên bờ sông Hoài, tiếng hô thai Bài Chòi vang lên rộn rã, nối dài mạch sống của di sản phi vật thể đại diện nhân loại giữa lòng phố cổ.",
+        "hours": "19:00 – 21:30 mỗi tối tại Vườn tượng An Hội",
+        "mapsQuery": "Vườn tượng An Hội, Hội An, Quảng Nam"
       },
       "en": {
         "name": "Hoi An Bai Choi Folk Artist",
         "location": "Hoi An Ancient Town",
         "quote": "“When the bamboo clappers strike, strangers draw close—daily joys and river tales turn into shared song.”",
-        "story": "Each lantern-lit evening by the Hoai River, lively Bai Choi verses echo across bamboo pavilions, keeping UNESCO-recognized folk theatre vibrant for new generations."
+        "story": "Each lantern-lit evening by the Hoai River, lively Bai Choi verses echo across bamboo pavilions, keeping UNESCO-recognized folk theatre vibrant for new generations.",
+        "hours": "19:00 – 21:30 Nightly at An Hoi Sculpture Garden",
+        "mapsQuery": "An Hoi Sculpture Garden, Hoi An"
       }
     }
   ],

@@ -9,14 +9,14 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        ivory: "#FDFBF7",
-        coconut: "#F4EFE6",
-        terracotta: "#A8442A",
-        ceramic: "#8C321A",
-        indigo: "#1E3A4C",
-        "hoian-gold": "#E8A838",
-        ink: "#231F20",
-        "ink-muted": "#5A524C",
+        ivory: "#FAF6F0",
+        coconut: "#F3ECE1",
+        terracotta: "#C0562B",
+        ceramic: "#9E411C",
+        indigo: "#1A1D24",
+        "hoian-gold": "#E5A93C",
+        ink: "#1A1D24",
+        "ink-muted": "#59524C",
       },
       fontFamily: {
         serif: ["var(--font-playfair)", "var(--font-merriweather)", "Georgia", "serif"],
@@ -25,7 +25,7 @@ const config: Config = {
       },
       backgroundImage: {
         "paper-grain":
-          "radial-gradient(rgba(140, 50, 26, 0.03) 1px, transparent 0)",
+          "radial-gradient(rgba(192, 86, 43, 0.035) 1px, transparent 0)",
       },
       backgroundSize: {
         "paper-grain": "24px 24px",
